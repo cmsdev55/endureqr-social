@@ -121,6 +121,24 @@ reminder khud close ho jata hai.
 
 ---
 
+## Quora: roz email mein sawal + tayyar jawab (free)
+
+5 Dec 2026 se 30 din tak, har subah ~8:30 baje (Pakistan) **Quora reminder** workflow aap ko GitHub issue assign
+karta hai, aur GitHub us ka **email** bhejta hai. Email mein:
+
+1. Aaj ke Quora sawal ka link.
+2. Poora jawab: copy karo, Quora pe "Answer" dabao, paste karo, 2-3 lafz apne andaaz mein badlo, aur Post karo.
+3. Chhota extra kaam (upvote, comments ka jawab; har hafte ek alag kaam).
+
+30 mein se sirf 6 jawab mein EndureQR ka link hai (disclosure ke saath), baqi sirf madad ke liye. Saare sawal aur
+jawab `quora.json` mein hain. Profile: quora.com/profile/Armaghan-22.
+
+- **Setup:** kuch nahi, push hote hi chalne lagta hai. Email na aaye to upar X wale hisse ki Notifications settings dekho.
+- **Test:** **Actions → Quora reminder → Run workflow** (day: 1, Dry run ✅) → log mein reminder dikh jayega.
+- **Band karna:** **Actions → Quora reminder → ⋯ → Disable workflow**. 30 din baad ye khud kuch nahi bhejta.
+
+---
+
 ## X (Twitter) auto-posting (optional, paid API)
 
 Agar baad mein haath se post karna mushkil lage: wahi daily workflow X pe khud bhi post kar sakta hai. Phir
