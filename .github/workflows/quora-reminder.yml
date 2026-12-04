@@ -1,0 +1,51 @@
+name: Quora reminder
+
+# Every morning, opens a GitHub issue assigned to you with today's Quora question + a ready answer (quora.json),
+# so GitHub emails you and notifies the GitHub app. You post it by hand on quora.com/profile/Armaghan-22.
+# GitHub often starts scheduled runs hours late, so it is triggered three times: 8:23, 9:53 and 11:23 am
+# Pakistan time. The first run that starts sends the reminder; later ones see it exists and skip.
+# The plan runs 30 days from "start" in quora.json (5 Dec 2026 – 3 Jan 2027); after that it does nothing.
+on:
+  schedule:
+    - cron: "23 3 * * *"
+    - cron: "53 4 * * *"
+    - cron: "23 6 * * *"
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "Day to remind about (1–30). Leave empty for today's."
+        required: false
+      dry_run:
+        description: "Dry run (show the reminder, create nothing)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: |
+            quora.json
+            scripts/quora-reminder.mjs
+            scripts/captions.mjs
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Remind
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DAY: ${{ inputs.day }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          ARGS=()
+          if [[ "$DAY" =~ ^[0-9]+$ ]]; then ARGS+=(--day "$DAY"); fi
+          if [ "$DRY_RUN" = "true" ]; then ARGS+=(--dry-run); fi
+          node scripts/quora-reminder.mjs "${ARGS[@]}"

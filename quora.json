@@ -1,0 +1,224 @@
+{
+  "start": "2026-12-05",
+  "profile": "https://www.quora.com/profile/Armaghan-22",
+  "daily": "2 minute extra: QR Codes topic (quora.com/topic/QR-Codes) kholein, 1-2 achhe jawab upvote karein, aur apne purane jawabon par aaye comments ka jawab dein.",
+  "weekly": {
+    "1": "Is hafte ka extra: 2 Spaces follow karein (search: 'QR codes', 'small business marketing').",
+    "8": "Is hafte ka extra: profile photo lagayein (apni ya EndureQR logo), taake profile asli lage.",
+    "15": "Is hafte ka extra: Quora → Stats dekhein: kaunsa jawab sab se zyada parha gaya? Mujhe batayein.",
+    "22": "Is hafte ka extra: 1 sawal khud poochhein jo aap ko sach mein jaanna ho (QR ya small business ke baare mein).",
+    "29": "Mahine ka aakhri hafta: Stats ka screenshot mujhe bhejein, agle mahine ka plan usi se banega."
+  },
+  "days": [
+    {
+      "day": 1,
+      "question": "How can I check if a QR code is working before I print it?",
+      "url": "https://www.quora.com/How-can-I-check-if-a-QR-code-is-working-before-I-print-it",
+      "link": false,
+      "answer": "A quick checklist I use before anything goes to print:\n\n1. Scan it with two different phones, ideally one iPhone and one Android, using the normal camera app.\n2. Read the link the camera shows before you tap it. If it's your own website, great. If it's a short link from the QR company, find out what happens to it when a free trial or plan ends, because that's the most common reason printed codes stop working months later.\n3. Open the page on mobile data, not Wi-Fi, to make sure it loads quickly on a phone.\n4. Test the actual printed proof, at the real size, from the distance people will stand. A code that scans on your screen can fail on glossy paper, in dim light, or when printed too small.\n5. Keep a clear margin around the code and use dark on light. Light-coloured or inverted codes fail on some older phones.\n\nTen minutes of testing is a lot cheaper than reprinting 500 flyers."
+    },
+    {
+      "day": 2,
+      "question": "What is the (a) minimum and (b) optimal size for a QR Code to allow it to be read by a mobile device?",
+      "url": "https://www.quora.com/What-is-the-a-minimum-and-b-optimal-size-for-a-QR-Code-to-allow-it-to-be-read-by-a-mobile-device",
+      "link": false,
+      "answer": "It depends on two things: how far away people will scan from, and how much data is in the code.\n\n(a) Minimum: for something held in the hand (business card, product label), about 2 cm (0.8 in) wide is a safe floor for a short link. Smaller can work, but older phones start to struggle.\n\n(b) Optimal: use the 10:1 rule. Make the code about one tenth of the scanning distance. Scanned from 1 metre, about 10 cm. From 3 metres (a poster or a shop window), about 30 cm.\n\nTwo things change the answer:\n- More data means more squares. A long URL makes a denser code, and every square gets smaller at the same print size. Use the shortest link you can.\n- Leave a quiet zone (blank margin) of about 4 squares on every side. Without it, phones often can't find the code at all.\n\nWhatever size you choose, test the printed proof at the real distance before printing the whole batch."
+    },
+    {
+      "day": 3,
+      "question": "Can QR codes stop working?",
+      "url": "https://www.quora.com/Can-QR-codes-stop-working",
+      "link": true,
+      "answer": "The pattern itself never expires, but yes, a QR code can stop working, and it's usually for one of these reasons:\n\n1. It was a \"dynamic\" code. Many generators don't put your link in the code. They put their own short link in it, which forwards to your page. If your free trial or subscription ends, or the company shuts down, that short link can stop forwarding, and every printed copy stops working. You can't tell by looking at it.\n2. The page it points to was moved or deleted. The code still works, but it opens an error page.\n3. Print problems: too small, low contrast, no blank margin around it, or a glossy or curved surface.\n\nWe tested this on 20 popular free generators (default settings, then decoded each file). Only 6 put the website link straight into the code. 3 gave their own short link instead, and two of those had limits (one works for 7 days, another stops after 100 scans). 11 wanted an account or email before you could download anything.\n\nThe full results and method are here: https://endureqr.com/guides/free-qr-code-generators-tested (disclosure: I work on EndureQR, a free generator, so I have an interest in this).\n\nThe simple test: scan your code and look at the link before tapping. If it's your own website, it will keep working as long as your page exists."
+    },
+    {
+      "day": 4,
+      "question": "Does the WiFi QR code change when the password changes or can you still connect to it with the previous QR code?",
+      "url": "https://www.quora.com/Does-the-WiFi-QR-code-change-when-the-password-changes-or-can-you-still-connect-to-it-with-the-previous-QR-code",
+      "link": false,
+      "answer": "The old code stops working. A WiFi QR code is just text in a fixed format, something like:\n\nWIFI:T:WPA;S:CafeGuest;P:oldpassword;;\n\nThe network name and the password are stored inside the pattern itself. Nothing is looked up online. So when you change the password, the old code still holds the old password, and phones that scan it will fail to join.\n\nThat's actually useful: if you printed a WiFi code and want to stop people using it, changing the password \"kills\" every copy of it.\n\nThe share code your phone shows in its WiFi settings is different. It's generated on the spot from the current password, so it is always up to date.\n\nIf you change your guest password regularly, make a fresh code each time and replace the printed one. Keeping it in a frame or stand makes that easy."
+    },
+    {
+      "day": 5,
+      "question": "How do I put my logo in the middle of a QR code?",
+      "url": "https://www.quora.com/How-do-I-put-my-logo-in-the-middle-of-a-QR-code",
+      "link": false,
+      "answer": "It works because QR codes have built-in error correction. Part of the pattern can be covered or damaged and the phone can still rebuild the data.\n\nHow to do it safely:\n\n1. Set the error correction to High (often labelled \"H\"). That lets roughly 30% of the code be unreadable and still scan.\n2. Keep the logo small, around 20% of the code's area or less, and put it in the centre.\n3. Never cover the three big squares in the corners. Phones use them to find and line up the code.\n4. Give the logo a solid white (or background-coloured) box around it, so its edges don't blend into the dots.\n5. Keep strong contrast: dark code on a light background.\n\nMost QR generators have a logo upload option that does all of this for you. If you add it yourself in a design tool, test the result with a few different phones, including an older one, before you print it."
+    },
+    {
+      "day": 6,
+      "question": "How do I avoid QR code scams?",
+      "url": "https://www.quora.com/How-do-I-avoid-QR-code-scams",
+      "link": false,
+      "answer": "Most QR scams work the same way: a fake code sends you to a fake page that asks for money or a login. A few habits stop almost all of them:\n\n1. Read the link before you tap it. Your camera shows the address first. If it's a strange domain, a misspelling of a real brand, or a random short link, don't open it.\n2. Be suspicious of stickers. Scammers stick their own codes over real ones on parking meters, EV chargers and posters. If the code looks stuck on top of something, don't use it.\n3. Never pay or log in from a QR code you didn't expect. For parking, bills or deliveries, open the official app or type the website yourself.\n4. Ignore QR codes in unexpected emails or letters that say your account is locked or a parcel is held. That's a classic phishing trick.\n5. Don't enter card details on a page you reached from a code in a public place unless you are sure who runs it.\n\nA QR code is just a link you can't read with your eyes. Treat it like a link in a random text message."
+    },
+    {
+      "day": 7,
+      "question": "What should the QR code on my business card link to?",
+      "url": "https://www.quora.com/What-should-the-QR-code-on-my-business-card-link-to",
+      "link": false,
+      "answer": "It depends on what you want people to do after they meet you. The three common choices:\n\n1. A contact card (vCard). Scanning offers to save your name, phone, email and company straight into their contacts. Best for sales, trades and anyone who wants calls. The downside: the details are fixed in the code, so if your number changes, you need new cards.\n2. Your LinkedIn profile. Good for networking events. It's always up to date because you edit LinkedIn, not the code.\n3. Your own page (website \"about\" page or a simple links page). The most flexible, because you can change what's on the page any time without reprinting.\n\nMy rule of thumb: if you want them to call you, use a vCard. If you want them to learn about you, use a page you control.\n\nWhatever you choose, print it at least 2 cm wide, keep a white margin around it, and scan a printed proof before ordering 500 cards."
+    },
+    {
+      "day": 8,
+      "question": "How can I open a QR code from a photo in my photos on an iPhone without installing other apps?",
+      "url": "https://www.quora.com/How-can-I-open-a-QR-code-from-a-photo-in-my-photos-on-an-iPhone-without-installing-other-apps",
+      "link": false,
+      "answer": "You don't need an app. On a recent iPhone:\n\n1. Open the photo or screenshot in the Photos app.\n2. Wait a second. A small QR or Live Text icon appears, or the code gets a yellow outline.\n3. Touch and hold the code (or tap the icon). The link appears, and you can open or copy it.\n\nIf nothing happens, check that Live Text is turned on: Settings → General → Language & Region → Live Text.\n\nAnother way: open the image, take a screenshot of it, tap the screenshot preview, and use the same press-and-hold.\n\nIf you are on a computer instead, Google Lens in Chrome (right-click the image → \"Search with Google Lens\") can read most QR codes too.\n\nAs always, read the link before you open it, especially if the image came from someone you don't know."
+    },
+    {
+      "day": 9,
+      "question": "What if you don't have a phone to scan a QR code on a restaurant menu?",
+      "url": "https://www.quora.com/What-if-you-dont-have-a-phone-to-scan-a-QR-code-on-a-restaurant-menu",
+      "link": false,
+      "answer": "Just ask for a paper menu. Most restaurants that use QR menus still keep a few printed copies for exactly this reason: dead batteries, no data signal, older guests, or people who simply prefer paper.\n\nIf they truly have none, the staff can read out the specials or bring the menu on a tablet.\n\nFor restaurant owners reading this: keeping a handful of printed menus is worth it. A QR menu should be an extra option, not the only one. A few other things help a lot:\n- Make the menu a fast mobile web page rather than a huge PDF.\n- Put the code where light falls on it, at a size that scans from a seated position (3-4 cm is plenty on a table).\n- Add a short line like \"Ask us for a paper menu\" next to the code.\n\nNobody should leave hungry because their phone died."
+    },
+    {
+      "day": 10,
+      "question": "How do I make a non-expiring QR code for free?",
+      "url": "https://www.quora.com/How-do-I-make-a-non-expiring-QR-code-for-free",
+      "link": true,
+      "answer": "What you want is a static QR code. In a static code, your link (or WiFi details, or text) is stored in the pattern itself. There's no middleman server, so there is nothing that can expire. It keeps working as long as the page it points to exists.\n\nHow to get one:\n1. Use a generator that offers a \"static\" code, and download it as PNG (for screens) or SVG (for printing).\n2. Check it before you use it: scan it and read the link your camera shows. If it's your own website address, it's static. If it's the generator's short link, it's dynamic, and that is the kind that can stop working when a trial or plan ends.\n\nWatch out: some \"free\" generators give you a dynamic code by default without saying so. When we tested 20 popular free generators, only 6 put the link directly into the code without asking for an account.\n\nI work on one that only makes static codes without sign-up, EndureQR (https://endureqr.com), so I'm biased, but the scan-and-check test above works for any generator."
+    },
+    {
+      "day": 11,
+      "question": "What colors do QR codes need to be?",
+      "url": "https://www.quora.com/What-colors-do-QR-codes-need-to-be",
+      "link": false,
+      "answer": "They don't have to be black and white. What matters is contrast: the dots must be much darker than the background.\n\nSafe rules:\n1. Dark dots on a light background. Navy, dark green, dark red, purple or brown on white or a pale colour all work well.\n2. Avoid inverted codes (light dots on a dark background). Many phones read them now, but some older phones and scanner apps still fail.\n3. Avoid light dot colours like yellow, light grey, pastel pink or light blue. The phone can't separate them from the background.\n4. Be careful with gradients. They're fine if even the lightest part of the gradient is still clearly dark.\n5. Keep the background plain behind the code, and leave a blank margin around it.\n\nA quick test: convert your design to greyscale. If the code still looks clearly dark on light, it will scan. Then test the printed version, because ink often comes out lighter than it looks on screen."
+    },
+    {
+      "day": 12,
+      "question": "If you make a QR code, can you then change where it links to after you make it?",
+      "url": "https://www.quora.com/If-you-make-a-QR-code-can-you-then-change-where-it-links-to-after-you-make-it",
+      "link": false,
+      "answer": "It depends on the type of code.\n\nStatic code: no. The link is part of the pattern, so changing it means making a new code.\n\nDynamic code: yes. The code holds a short link owned by the QR company, and you change where that short link forwards to in your account. The catch is that it only works as long as you keep that account and the company keeps the link alive. If you cancel or the trial ends, the code may stop working or show an upgrade page.\n\nThere's a third option that many people miss: make a static code that points to a page you own, like yourwebsite.com/menu. The code never changes, but you can update that page whenever you like. You get the flexibility of a dynamic code without depending on a QR company.\n\nSo, before you print: if the content will change, either use a page you control or pick a dynamic provider that says clearly what happens to your codes if you stop paying."
+    },
+    {
+      "day": 13,
+      "question": "How can I track the number of scans on my QR code?",
+      "url": "https://www.quora.com/How-can-I-track-the-number-of-scans-on-my-QR-code",
+      "link": false,
+      "answer": "A QR code can't count anything by itself. It's just a picture of a link. To count scans, something has to sit between the scan and your page. Two ways to do that:\n\n1. A dynamic QR code. The code points to the provider's short link, which counts each visit and then forwards to your page. You get a dashboard with scans by day, device and rough location. The trade-off: you depend on that provider staying active and you usually need a paid plan.\n\n2. A static code plus your own analytics. Add tracking tags to your link, for example:\nyoursite.com/offer?utm_source=flyer&utm_medium=qr\nThen make a normal static code of that link. Google Analytics (or whatever you use) will show visits from \"flyer / qr\". This is free, it never expires, and you can use a different tag for each poster or location.\n\nOption 2 counts visits that load your page, which is usually what you care about anyway."
+    },
+    {
+      "day": 14,
+      "question": "How do WiFi QR codes work?",
+      "url": "https://www.quora.com/How-do-WiFi-QR-codes-work",
+      "link": false,
+      "answer": "A WiFi QR code is ordinary text written in a special format that phones understand:\n\nWIFI:T:WPA;S:MyNetwork;P:mypassword;;\n\nT is the security type (WPA, WEP or none), S is the network name, and P is the password. That text is turned into the QR pattern.\n\nWhen you scan it with the camera, the phone recognises the WIFI: format and offers to join that network. It fills in the name and password for you, so nobody has to type a long password. Most iPhones and Android phones from the last several years do this right from the camera app.\n\nA few things to know:\n- Nothing happens online. The code works even if the internet is down, because the password is inside it.\n- Anyone who can see the code can join, and the password can be read from it. Put guests on a separate guest network.\n- If you change the password, the old code stops working and you need a new one."
+    },
+    {
+      "day": 15,
+      "question": "Is it possible that the generator of QR code changes my content (for example, Facebook page link) to some ads by the time?",
+      "url": "https://www.quora.com/Is-it-possible-that-the-generator-of-QR-code-changes-my-content-for-example-Facebook-page-link-to-some-ads-by-the-time",
+      "link": true,
+      "answer": "Yes, it can happen, but only with one type of code.\n\nIf the generator gave you a dynamic code, the pattern holds the generator's own short link, not your Facebook link. Every scan goes through their server first. That means they can change what people see: an ad page, an \"upgrade your plan\" page, or nothing at all.\n\nIf you have a static code, your Facebook link is written into the pattern itself. Nobody can change it later, not even the company that made it.\n\nHow to check yours: scan it and look at the address your camera shows before opening it. If it's facebook.com/yourpage, you're safe. If it's a short domain belonging to the QR company, it's dynamic.\n\nThis isn't hypothetical. When we read the pricing and help pages of 17 services that offer dynamic codes, 10 said that some codes stop, pause or change, with ads or a scan cap, when a trial or plan ends. Details are in our test write-up: https://endureqr.com/guides/free-qr-code-generators-tested (disclosure: I work on EndureQR, which makes static codes)."
+    },
+    {
+      "day": 16,
+      "question": "How do you create a QR code for wedding invitations?",
+      "url": "https://www.quora.com/How-do-you-create-a-QR-code-for-wedding-invitations",
+      "link": false,
+      "answer": "First decide what guests should land on. The most useful options:\n- Your wedding website (details, map, schedule, dress code).\n- An RSVP form. A free Google Form works well and collects answers in a spreadsheet.\n- A shared photo album for the day itself (on table cards rather than the invitation).\n\nThen:\n1. Get the final link. If the website might change address, use a page whose address won't change.\n2. Make a static QR code of that link and download it as SVG or high-resolution PNG for the printer.\n3. Match it to your design if you like (dark colour from your palette on a light background), but keep the contrast strong.\n4. Size: at least 2 cm (0.8 in) wide on an invitation. Leave a blank margin around it.\n5. Add a short line above it, like \"Scan to RSVP by 1 May\", so guests know why to scan.\n6. Scan a printed proof with a couple of phones before printing all the invitations.\n\nStatic codes don't expire, so the code will still work when people dig the invitation out years later."
+    },
+    {
+      "day": 17,
+      "question": "How do I scan a QR code from a screenshot or image on my computer?",
+      "url": "https://www.quora.com/How-do-I-scan-a-QR-code-from-a-screenshot-or-image-on-my-computer",
+      "link": true,
+      "answer": "A few easy ways, no phone needed:\n\n1. Google Lens in Chrome: right-click the image (or open the screenshot in Chrome) and choose \"Search with Google Lens\". It usually shows the link inside the code.\n2. An online QR scanner: drop or paste the image into the page and it shows what the code contains. I'd pick one that reads the image in your browser rather than uploading it, especially if the code is for something private like a WiFi password or a payment.\n3. Your phone, after all: open the screenshot on your computer screen and point your phone camera at it.\n\nI work on a free browser-based one that doesn't upload the image (https://endureqr.com/qr-code-scanner). Any decent scanner will do the job, though.\n\nWhatever you use, read the link before opening it. A scanner shows you where a code leads, which is a good safety habit for codes from emails or strangers."
+    },
+    {
+      "day": 18,
+      "question": "Why is my iPhone camera not scanning the QR code?",
+      "url": "https://www.quora.com/Why-is-my-iPhone-camera-not-scanning-the-QR-code",
+      "link": false,
+      "answer": "Work through these in order:\n\n1. Check the setting: Settings → Camera → \"Scan QR Codes\" must be on.\n2. Use the normal photo mode, not portrait or video, and hold still for a second or two.\n3. Distance: move closer or further away until the whole code, including a bit of margin, fills about half the screen.\n4. Clean the lens. A smudge is the most common cause.\n5. Light: glare from a glossy surface or a dark room both cause failures. Tilt the paper slightly or turn on more light.\n6. Try the Code Scanner in Control Centre (add it in Settings → Control Centre if it isn't there). It's a bit more patient than the camera.\n\nIf none of that works, the problem is probably the code itself: printed too small, low contrast (light colours), inverted colours, no blank margin, or damaged. If other people's phones can't scan it either, the code needs to be reprinted."
+    },
+    {
+      "day": 19,
+      "question": "Why don't real estate agents put QR codes on the for sale signs?",
+      "url": "https://www.quora.com/Why-dont-real-estate-agents-put-QR-codes-on-the-for-sale-signs",
+      "link": false,
+      "answer": "Many do now, but there are good reasons some don't:\n\n1. Size. A sign is read from the street, often from 5-10 metres away. A QR code needs to be roughly one tenth of the scanning distance, so 50 cm or more for a car-side scan. That's most of the sign.\n2. Drivers can't safely scan. A lot of sign traffic is from cars.\n3. The listing changes. If the code goes straight to one listing page and the house sells, the sign becomes useless or points to a dead page.\n\nThe agents who do it well:\n- Put the code on a rider or the flyer box, where people walk up close.\n- Link to a page they control (their own listing page or a short address on their website), so they can update it when the property sells and reuse the sign.\n- Add a short call to action: \"Scan for price, photos and a virtual tour\".\n\nDone that way, it's one of the easiest ways to turn a passer-by into a lead."
+    },
+    {
+      "day": 20,
+      "question": "Can a QR code store a full document or PDF?",
+      "url": "https://www.quora.com/Can-a-QR-code-store-a-full-document-or-PDF",
+      "link": false,
+      "answer": "Not really. The largest QR code (version 40) holds at most 2,953 bytes, which is roughly 2,900 characters of ordinary text, and only at its lowest error correction. A one-page PDF is usually tens or hundreds of kilobytes, so it's far too big. And a code that big would be very dense and hard to scan.\n\nWhat people do instead:\n1. Put the PDF online, for example on your website, Google Drive or Dropbox, with \"anyone with the link can view\".\n2. Make a QR code of that link.\n\nWhen someone scans, the phone opens the link and shows the PDF.\n\nTwo tips:\n- If you host the file on your own site and later replace it with a new version under the same address, the same QR code shows the new document. No reprint needed.\n- With Google Drive, check the sharing setting. If it's \"restricted\", people who scan will see an access request instead of the file.\n\nIf you only need a short text (a few sentences), that can go directly into the code, no internet needed."
+    },
+    {
+      "day": 21,
+      "question": "Are QR codes still popular? In my marketing flyers is it worth adding a QR code which takes scanner to my promotional page on my website?",
+      "url": "https://www.quora.com/Are-QR-codes-still-popular-In-my-marketing-flyers-is-it-worth-adding-a-QR-code-which-takes-scanner-to-my-promotional-page-on-my-website",
+      "link": false,
+      "answer": "Yes, it's worth it, as long as you do it properly. Since the pandemic, almost everyone knows how to scan with the phone camera, and no app is needed.\n\nWhat makes the difference between a code people scan and one they ignore:\n\n1. Link to the exact offer page, not your homepage. If the flyer says \"20% off this week\", the page should show that.\n2. Tell people why to scan: \"Scan for the full menu\" or \"Scan to book your free consultation\". A bare code gets far fewer scans.\n3. Make it big enough: at least 2.5-3 cm on a flyer, with a blank margin around it.\n4. Make the page mobile friendly and fast.\n5. Track it. Add tags to the link (for example ?utm_source=flyer&utm_medium=qr) so your analytics show exactly how many visits came from the flyer.\n\nAlso print the web address in small text under the code for people who prefer typing. Then you'll know within a week whether the flyer is working."
+    },
+    {
+      "day": 22,
+      "question": "Why does my Samsung phone not scan a QR code?",
+      "url": "https://www.quora.com/Why-does-my-Samsung-phone-not-scan-a-QR-code",
+      "link": false,
+      "answer": "Try these in order:\n\n1. Turn the feature on: open the Camera app → Settings (gear icon) → \"Scan QR codes\" → On.\n2. Use the normal Photo mode, point at the code and hold still for a second or two. A link pops up at the bottom.\n3. If the camera still ignores it, try another built-in option: the \"Scan QR code\" button in the quick settings panel (swipe down twice; you may need to add it with the edit button), or Google Lens.\n4. Clean the camera lens and make sure there's enough light, with no glare on the code.\n5. Move closer or further until the whole code fits comfortably on screen.\n\nIf other phones can't read it either, the code itself is the problem: too small, too light, inverted colours, no white margin, or damaged. In that case it needs to be made or printed again."
+    },
+    {
+      "day": 23,
+      "question": "How do I set up a QR code for Google reviews?",
+      "url": "https://www.quora.com/How-do-I-set-up-a-QR-code-for-Google-reviews",
+      "link": true,
+      "answer": "It takes about five minutes:\n\n1. Get your review link. Sign in to the Google account that manages your business, search for your business name on Google (or open Google Business Profile), and choose \"Ask for reviews\" or \"Get more reviews\". Copy the short link it gives you.\n2. Make a QR code of that link. A static code is fine; the review link doesn't change.\n3. Test it: scan it and check that it opens the review box for your business.\n4. Put it where happy customers are: at the till, on receipts, on the table, on a thank-you card in the bag.\n5. Add a short line, like \"Enjoyed your visit? Scan to leave us a review.\"\n\nOne important rule: Google doesn't allow you to offer discounts or gifts in exchange for reviews, and it doesn't allow you to only ask happy customers through a filter. Just ask everyone, politely.\n\nI wrote a step-by-step guide with screenshots here: https://endureqr.com/guides/qr-code-for-google-reviews (disclosure: I work on EndureQR, which is a free generator)."
+    },
+    {
+      "day": 24,
+      "question": "Do free static QR codes ever expire?",
+      "url": "https://www.quora.com/Do-free-static-QR-codes-ever-expire",
+      "link": false,
+      "answer": "No. A static code is just a pattern that contains your data, like a printed web address that a phone can read. There's no account, server or subscription behind it, so there is nothing that can expire. A static code made today will scan the same way in 20 years.\n\nWhat can still go wrong:\n1. The destination disappears. If the code points to a web page and that page is deleted or moved, the code opens an error. Point it to an address you'll keep.\n2. Physical damage or fading. Scratches, sun-faded ink or a code printed too small can make it hard to read.\n3. It wasn't really static. Some \"free\" generators give you a dynamic code (their own short link) even when you didn't ask for one, and those can stop working when a trial ends.\n\nYou can check point 3 in seconds: scan the code and look at the address before tapping. If it's your own link, it's static and permanent."
+    },
+    {
+      "day": 25,
+      "question": "Is it a bad idea to put QR codes on a business card?",
+      "url": "https://www.quora.com/Is-it-a-bad-idea-to-put-QR-codes-on-a-business-card",
+      "link": false,
+      "answer": "Not at all. It's a good idea if it saves the other person effort. It's only a bad idea when it's done carelessly.\n\nIt helps when:\n- The code saves your contact details straight to their phone (a vCard code), so they don't have to type anything.\n- It links to something useful: your portfolio, booking page or LinkedIn.\n\nIt hurts when:\n- It's so small or light that it won't scan (keep it at least 2 cm wide, dark on light, with a margin).\n- It goes to a generic homepage that doesn't help them.\n- It's a dynamic code from a trial service that stops working a few months later, while your cards are still in people's wallets.\n- It replaces your phone and email. Keep the basics printed too; some people will never scan.\n\nDone right, it's a small square on the back that makes you easier to remember and easier to contact. Scan a printed proof before ordering."
+    },
+    {
+      "day": 26,
+      "question": "Are WiFi QR codes safe?",
+      "url": "https://www.quora.com/Are-WiFi-QR-codes-safe",
+      "link": false,
+      "answer": "Mostly yes, but you should know what's inside them.\n\nFor the network owner:\n- The password is stored in plain text inside the code. Anyone who scans it, or takes a photo of it, can read it and pass it on.\n- So use it for a guest network, not your main network with your computers and printers on it.\n- If you want to cut off everyone who has it, change the password; the old code stops working.\n\nFor the person scanning:\n- A WiFi code can't install anything or read your phone. It only offers to join a network, and your phone asks first.\n- The risk is joining a fake network. In a café or hotel, a fake code could connect you to a hotspot someone else controls. Only scan WiFi codes the business itself put up, and check the network name before you join.\n- On any public WiFi, avoid entering passwords or card details on sites that aren't HTTPS.\n\nUsed at home or in your own shop with a guest network, a WiFi code is perfectly safe and very convenient."
+    },
+    {
+      "day": 27,
+      "question": "How do I create a QR code for a PDF file?",
+      "url": "https://www.quora.com/How-do-I-create-a-QR-code-for-a-PDF-file",
+      "link": false,
+      "answer": "A QR code can't hold the PDF itself (it's too big), so you put the PDF online and make a code of its link:\n\n1. Upload the PDF. Options: your own website, Google Drive, Dropbox or OneDrive.\n2. Make the link public. In Google Drive: Share → General access → \"Anyone with the link\" → Viewer. Copy the link.\n3. Make a QR code of that link with any QR generator and download it (SVG or high-resolution PNG for printing).\n4. Test it on a phone that is not signed in to your Google account, to be sure strangers can open it.\n\nTips:\n- If the PDF will be updated (menus, price lists), host it on your own site and keep the same file address when you upload new versions. The same printed code then shows the latest file.\n- Large PDFs load slowly on phones. Compress it first, or turn it into a simple web page.\n- Add a line like \"Scan for the full price list\" next to the code."
+    },
+    {
+      "day": 28,
+      "question": "Is there any truly free QR code generator that doesn't ask for a signup or add a watermark?",
+      "url": "https://www.quora.com/Is-there-any-truly-free-QR-code-generator-that-doesnt-ask-for-a-signup-or-add-a-watermark",
+      "link": true,
+      "answer": "Yes, a few. But \"free\" on a lot of QR sites comes with a catch, so here's what to check, whichever one you use:\n\n1. No account needed to download. If it asks for an email first, it's usually leading to a trial.\n2. It's a static code. Scan the downloaded code and look at the link. If it's your own web address, the code is static and will never expire. If it's the site's short link, it's dynamic and can stop working later.\n3. Clean download. Look for SVG or high-resolution PNG, with no logo or text added by the generator.\n4. No scan limits or ad pages. Static codes can't have them, which is another reason to prefer static.\n\nWhen we tested 20 popular free generators on their default settings, only 6 gave a code with the link directly inside, without asking for an account. 11 wanted a sign-up or email first.\n\nFull disclosure: I work on EndureQR (https://endureqr.com), which is free with no sign-up or watermark and only makes static codes. The four checks above work for any site, though."
+    },
+    {
+      "day": 29,
+      "question": "How do QR codes work?",
+      "url": "https://www.quora.com/How-do-QR-codes-work",
+      "link": false,
+      "answer": "A QR code is a grid of black and white squares (\"modules\") that stores data, usually a web address, as bits.\n\nThe main parts:\n- The three big squares in the corners are finder patterns. They let the phone find the code and work out its angle, even if it's tilted or upside down.\n- Smaller patterns help line up the grid on curved or distorted surfaces.\n- The remaining squares hold the data, plus extra error-correction data.\n\nThat error correction (Reed-Solomon codes) is the clever bit. Depending on the level chosen, about 7% to 30% of the code can be dirty, damaged or covered by a logo, and the phone can still rebuild the full content.\n\nWhen you scan, the camera finds the corner squares, reads the grid, fixes any errors, and turns the bits back into text. If the text is a web address, the phone offers to open it.\n\nThey were invented in 1994 by Denso Wave, a Toyota group company, to track car parts in factories. \"QR\" stands for \"Quick Response\"."
+    },
+    {
+      "day": 30,
+      "question": "What are the cons of using a QR code digital menu for dine-in restaurants?",
+      "url": "https://www.quora.com/What-are-the-cons-of-using-a-QR-code-digital-menu-for-dine-in-restaurants",
+      "link": false,
+      "answer": "Some real downsides, most of which can be fixed:\n\n1. Not everyone can or wants to use it. Older guests, kids, people with a dead battery or no data. Fix: keep a few paper menus and say so next to the code.\n2. Slow or awkward menus. A huge PDF that needs zooming is a bad experience. Fix: a simple mobile web page that loads in a couple of seconds.\n3. Phones on the table. Some guests feel it makes dinner less social, and it can feel less \"special\" in fine dining.\n4. Codes that stop working. If the menu code came from a dynamic QR service and the trial ends, every table code can break at once. Fix: use a static code pointing to a page you control.\n5. Poor scanning. Codes too small, in dim light, or on glossy surfaces. Fix: 3-4 cm codes, matte print, test from a seated position.\n\nThe upsides (instant price changes, less printing, photos of dishes) are real too. The best restaurants offer both, and let guests choose."
+    }
+  ]
+}
