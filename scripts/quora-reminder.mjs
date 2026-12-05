@@ -73,10 +73,32 @@ for (const old of mine.filter((i) => i.state === "open" && i.title !== title)) {
   await api(`/issues/${old.number}`, { method: "PATCH", body: JSON.stringify({ state: "closed", state_reason: "not_planned" }) });
   console.log(`Closed an earlier reminder #${old.number}`);
 }
-if (mine.some((i) => i.title === title)) {
+// GitHub's "you were assigned" email does not include the issue text. A comment's email does, in full,
+// so the whole task (thread link + answer) is also posted as a comment: the email then has everything.
+const emailText = `**Aaj ka sawal (thread):** ${task.question}
+${task.url}
+
+**Ye jawab copy karke wahan paste karein:**
+
+---
+
+${task.answer}
+
+---
+
+${task.link ? "Is jawab mein EndureQR ka link aur disclosure hai; dono rehne dein." : "Is jawab mein koi link nahi hai (jaan boojh kar)."}
+
+${plan.daily}${weekly ? `\n\n**${weekly}**` : ""}`;
+
+let issue = mine.find((i) => i.title === title);
+if (issue && issue.comments > 0) {
   console.log(`Already sent: ${title}`);
   process.exit(0);
 }
-const assignee = process.env.REMINDER_ASSIGNEE || repo.split("/")[0];
-const issue = await api(`/issues`, { method: "POST", body: JSON.stringify({ title, body, assignees: [assignee] }) });
-console.log(`Reminder created: ${issue.html_url}`);
+if (!issue) {
+  const assignee = process.env.REMINDER_ASSIGNEE || repo.split("/")[0];
+  issue = await api(`/issues`, { method: "POST", body: JSON.stringify({ title, body, assignees: [assignee] }) });
+  console.log(`Reminder created: ${issue.html_url}`);
+}
+await api(`/issues/${issue.number}/comments`, { method: "POST", body: JSON.stringify({ body: emailText }) });
+console.log(`Full task posted as a comment (emailed): ${issue.html_url}`);
