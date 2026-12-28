@@ -13,13 +13,17 @@
  *   META_PAGE_TOKEN    secret   long-lived Page access token (see SETUP.md)
  *   FB_PAGE_ID         secret   numeric Facebook Page id
  *   IG_USER_ID         secret   numeric Instagram professional (Creator or Business) account id
- *   SOCIAL_START_DATE  variable YYYY-MM-DD that is day 1 (UTC)
+ *   SOCIAL_START_DATE  variable YYYY-MM-DD that is day 1 (UTC), used only when posts.json has no "start"
  *   X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET   secrets   X app keys (SETUP.md, X section)
  *   SOCIAL_PLATFORMS   variable optional, any of "ig,fb,x" (default "ig,fb")
  *   X_INCLUDE_LINK     variable optional, "true" adds the guide link to X posts (X charges much more for links)
  *   SOCIAL_REELS_AUTO  variable optional, where reels are auto-posted: "fb" (default), "ig,fb" or "none".
  *                      Instagram's API can't add sounds from its music library, so by default Instagram
  *                      reels are scheduled by hand in the app with a sound (REELS.md lists them).
+ *
+ * posts.json can override the variables for its series: "start" (day 1), "series" (media file prefix, e.g. s2),
+ * "autoPlatforms" (only these are ever auto-posted, e.g. ["ig","fb"] when X is posted by hand) and "reelsAuto"
+ * (series 2 reels have their own music, so they auto-post to Instagram too).
  *
  * Images and reels must already be live on GitHub Pages (media/ pushed to main, Pages enabled).
  */
@@ -35,15 +39,15 @@ const argv = process.argv.slice(2);
 const DRY = argv.includes("--dry-run");
 const dayArg = argv.includes("--day") ? Number(argv[argv.indexOf("--day") + 1]) : null;
 const list = (v) => v.split(",").map((s) => s.trim()).filter((s) => s && s !== "none");
-const platforms = list(process.env.SOCIAL_PLATFORMS || "ig,fb");
-const reelsAuto = list(process.env.SOCIAL_REELS_AUTO || "fb");
-
-const { posts, hashtagsBase = [] } = JSON.parse(await readFile(join(ROOT, "posts.json"), "utf8"));
+const file = JSON.parse(await readFile(join(ROOT, "posts.json"), "utf8"));
+const { posts, hashtagsBase = [], series } = file;
+const platforms = list(process.env.SOCIAL_PLATFORMS || "ig,fb").filter((p) => !file.autoPlatforms || file.autoPlatforms.includes(p));
+const reelsAuto = file.reelsAuto || list(process.env.SOCIAL_REELS_AUTO || "fb");
 
 function today() {
   if (dayArg) return dayArg;
-  const start = process.env.SOCIAL_START_DATE;
-  if (!start) notSetUp("SOCIAL_START_DATE variable is not set");
+  const start = file.start || process.env.SOCIAL_START_DATE;
+  if (!start) notSetUp("no \"start\" in posts.json and the SOCIAL_START_DATE variable is not set");
   return dayFor(start);
 }
 
@@ -72,10 +76,11 @@ if (SPECIAL) {
   day = today();
   post = posts.find((p) => p.day === day);
   if (!post) {
+    if (day < 1) { console.log(`Day ${day}: this series starts on ${file.start || process.env.SOCIAL_START_DATE}. Nothing to post yet.`); process.exit(0); }
     console.log(`Day ${day}: nothing scheduled (posts.json has days ${posts[0].day}–${posts.at(-1).day}). Add more posts to keep going.`);
     process.exit(0);
   }
-  media = mediaFor(post);
+  media = mediaFor(post, series);
   ({ ig: captionIG, fb: captionFB, x: captionX, marker } = captionsFor(post, hashtagsBase));
 }
 const NAMES = { ig: "Instagram", fb: "Facebook", x: "X" };

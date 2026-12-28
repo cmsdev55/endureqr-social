@@ -3,11 +3,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "render": "node scripts/render.mjs",
+    "render": "node scripts/render-s2.mjs",
+    "preview": "node scripts/preview.mjs",
     "post": "node scripts/post.mjs",
     "dry-run": "node scripts/post.mjs --dry-run",
-    "reels": "node scripts/reels-list.mjs",
-    "music": "node scripts/add-music.mjs"
+    "remind": "node scripts/daily-reminder.mjs --dry-run"
   },
   "devDependencies": {
     "playwright": "^1.64.1",

@@ -1,0 +1,515 @@
+{
+  "start": "2027-01-01",
+  "days": [
+    {
+      "day": 1,
+      "quora": {
+        "question": "What are practical ways to use QR codes for small businesses?",
+        "url": "https://www.quora.com/What-are-practical-ways-to-use-QR-codes-for-small-businesses",
+        "link": false,
+        "answer": "The ones that get scanned are the ones that save the customer a step. A few that work in almost any shop, salon, café or trade business:\n\n1. A Google review card at the till or on receipts. Ask at the moment someone says thanks, then point them at the card.\n2. A guest WiFi sign. Nobody has to spell out the password again.\n3. Your menu, price list or service list, so you can show more than fits on a sign.\n4. A WhatsApp or booking code on the van, the shop window or a flyer. Prefill a message like \"Hi, I saw your flyer\" so you know where it came from.\n5. A contact code on business cards that saves your details straight into the phone.\n6. A scan-to-pay sign, with your business name printed under it so customers can check who they are paying.\n7. On packaging: instructions, care tips or a reorder page.\n\nThree rules make the difference between a code people use and one they ignore. Say what they get (\"Scan to book\"), make it big enough (at least 2 cm across up close, and about a tenth of the reading distance on signs), and test the printed version on an iPhone and an Android phone before you order the full run."
+      },
+      "reddit": {
+        "subreddit": "r/smallbusiness",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/smallbusiness/search/?q=qr+code&sort=new&t=week",
+        "look_for": "An owner asking whether QR codes on flyers, signs or receipts are worth it, or what theirs should link to.",
+        "title": null,
+        "body": "Worth it when the scan saves the customer a step, pointless when it just opens your homepage.\n\nThe ones I'd actually bother with: a Google review card at the till, a guest WiFi sign, a menu or price list, and a WhatsApp or booking code on the van or window. Each of those does one thing the customer already wanted to do.\n\nTwo things decide whether anyone scans: the words next to it (\"Scan to book a slot\" beats a bare code) and the size. Up close it needs to be 2 cm or more, and on a sign roughly a tenth of the distance people read it from.\n\nAlso scan the printed proof on an iPhone and an Android before you order 500 of anything. Cheaper than finding out from customers."
+      }
+    },
+    {
+      "day": 2,
+      "quora": {
+        "question": "Can the QR code be scanned without an app?",
+        "url": "https://www.quora.com/Can-the-QR-code-be-scanned-without-an-app",
+        "link": false,
+        "answer": "Yes. On almost any phone made in the last several years, the camera already reads QR codes.\n\niPhone: open the Camera app, point it at the code and tap the yellow link that appears. There's also a Code Scanner button you can add to Control Centre.\n\nAndroid: most camera apps do it directly. On Samsung, the option is in the Camera settings (\"Scan QR codes\"). If your camera doesn't, Google Lens (built into many phones and the Google app) reads codes too.\n\nFrom a screenshot or photo: on iPhone, open the image in Photos and press on the code. On Android, use Google Lens or Circle to Search. On a computer, Chrome's Google Lens option (right-click the image) works.\n\nOne reason to skip \"QR scanner\" apps from the app store: many are full of ads and some ask for permissions they don't need. The built-in camera is safer.\n\nWhatever you use, look at the link it shows before you tap it. If the address doesn't match what the sign or letter claims to be, don't open it."
+      },
+      "reddit": {
+        "subreddit": "r/printing",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/printing/search/?q=qr+code&sort=new&t=month",
+        "look_for": "Someone asking what file or resolution to use for a QR code on a print job, or why a customer's QR looks soft.",
+        "title": null,
+        "body": "Ask for a vector, SVG or PDF. A QR code is just squares, so vector keeps the edges perfectly sharp at any size and you never have to think about DPI. If all you have is a PNG, scale it by whole multiples with nearest-neighbour resampling so the edges don't blur, and never use a JPEG of a screenshot.\n\nOn press, make the code 100% K only. Rich black on a small code can misregister and give fuzzy edges, which is exactly what phones hate.\n\nKeep the blank margin around it, about four modules wide, and make sure the trim or a border isn't eating into it. Minimum about 2 cm for close-up items.\n\nThen scan a hard proof on two phones before the run."
+      }
+    },
+    {
+      "day": 3,
+      "quora": {
+        "question": "How do I create a QR code restaurant menu?",
+        "url": "https://www.quora.com/How-do-I-create-a-QR-code-restaurant-menu",
+        "link": false,
+        "answer": "Three steps, and the first one matters most.\n\n1. Put the menu online. A simple web page reads far better on a phone than a PDF of your printed menu, because guests don't have to pinch and zoom. If you only have a PDF, upload it to your own website rather than a file-sharing link that might change.\n\n2. Make a QR code of that page's address. A free static code is enough if the address will stay the same. The trick is to keep the address fixed and update the page behind it, so new prices or dishes never need a new code.\n\n3. Print it properly. On a table tent read from about 30 to 40 cm, make the code at least 3 cm wide. Dark code on a light background, a clear white margin around it, and a short line like \"Scan for menu and allergens\". Use a matte finish, as gloss lamination reflects the lights.\n\nBefore you print a stack of them, scan a proof at a table in your actual lighting, on both an iPhone and an Android phone.\n\nTwo more things: keep a few paper menus for guests who prefer them, and check the tables now and then for stickers stuck over your code."
+      },
+      "reddit": {
+        "subreddit": "r/restaurateur",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/restaurateur/search/?q=qr+menu&sort=new&t=year",
+        "look_for": "An owner debating QR menus versus paper menus, or asking how guests feel about them.",
+        "title": null,
+        "body": "Doing both seems to be where most places land. A QR menu is great for you because you can change prices or 86 a dish without reprinting, and you can put full allergen info on it. But some guests really dislike it, and a dead phone or bad signal leaves them stuck.\n\nIf you do it, a few things make it less annoying for guests:\n\n- Make it a proper mobile page, not a PDF of the printed menu. Pinch-zooming a PDF is what people hate.\n- Code on the table at least 3 cm wide, matte not glossy, facing the seat.\n- Say what it opens: \"Menu and allergens\".\n- Paper menus on request, no attitude about it.\n\nAnd check the table codes now and then for stickers stuck over them."
+      }
+    },
+    {
+      "day": 4,
+      "quora": {
+        "question": "What is the difference between a static and a dynamic QR code?",
+        "url": "https://www.quora.com/What-is-the-difference-between-a-static-and-a-dynamic-QR-code",
+        "link": false,
+        "answer": "Think of it as a printed address versus a forwarding service.\n\nA static code is the printed address. Your link (or WiFi details, or contact card) is stored in the pattern itself. It works for as long as the destination exists, it doesn't depend on any company, and it never expires. The catch: you can't change it after printing, and nobody counts the scans for you.\n\nA dynamic code contains a short link that belongs to the QR service. When someone scans, that service forwards them to wherever you've told it to. So you can change the destination after printing and see how many scans you got. The catch: every scan depends on that service staying in business and on your account being in good standing.\n\nThat second point is where people get caught. Some \"free\" generators hand out dynamic codes that stop working when a trial ends.\n\nBefore you print a dynamic code, ask the provider one question: what happens to my printed codes if I stop paying?\n\nThere's also a middle route. Make a static code that points to a page on your own website. You can change the page whenever you like, and the code depends on nobody but you."
+      },
+      "reddit": {
+        "subreddit": "r/AskMarketing",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/AskMarketing/search/?q=qr+code+tracking&sort=new&t=month",
+        "look_for": "Someone asking how to measure scans or results from QR codes on flyers, posters or other offline placements.",
+        "title": null,
+        "body": "Cheapest reliable way: UTM tags on the link in the code, one link per placement. utm_source=poster-high-st, utm_medium=print, utm_campaign=whatever. Then GA4's traffic acquisition report by session source/medium or campaign shows you each one.\n\nTwo practical things. Long UTM links make dense codes that are harder to scan, so either keep values short or set up a short path on your own domain that redirects to the full tagged URL. Check the redirect keeps the query string.\n\nAnd treat the numbers as a floor. Analytics counts sessions, not scans, so anyone who closes the tab before it loads is missing, and in the UK and EU anyone who declines cookies won't show up either. Compare placements against each other rather than reading the totals literally."
+      }
+    },
+    {
+      "day": 5,
+      "quora": {
+        "question": "How can I generate a QR Code to share Wifi details?",
+        "url": "https://www.quora.com/How-can-I-generate-a-QR-Code-to-share-Wifi-details",
+        "link": true,
+        "answer": "If you just want to let a friend on, your phone can already do it:\n\n- Android: Settings, WiFi, tap the gear next to your network, then Share. It shows a QR code.\n- iPhone: recent versions of iOS can show a QR code for a saved network in the Passwords app.\n\nFor a printed sign in a shop, office or holiday let, use a QR generator with a WiFi option:\n\n1. Enter the network name exactly as it appears. It's case-sensitive, and a stray space will break it.\n2. Enter the password and pick the security type (almost always WPA/WPA2).\n3. Tick \"hidden network\" only if your network really is hidden.\n4. Download and print it with a line like \"Scan to join our WiFi\", and print the password underneath for laptops.\n\nTwo things worth knowing. The password sits in the code as plain text, so use a guest network rather than your main one. And the code is fixed: if you change the password, print a new sign.\n\nAlso prefer a generator that builds the code in your browser, so your password isn't sent to someone's server.\n\n(I make EndureQR, so I'm biased: there's a free printable WiFi sign template here: https://endureqr.com/qr-code-templates)"
+      },
+      "reddit": {
+        "subreddit": "r/graphic_design",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/graphic_design/search/?q=qr+code&sort=new&t=month",
+        "look_for": "A designer asking how to make a QR code look on-brand (colours, rounded dots, logo) without breaking it.",
+        "title": null,
+        "body": "You've got more room than people think, with a few hard limits.\n\nFine to change: colours, rounded or dotted modules, styled corner squares, a small logo in the middle.\n\nDon't touch:\n- Contrast. Dark modules on a light background. Inverted codes (light on dark) fail on a fair number of phone cameras.\n- The three corner squares need to stay recognisable as squares-in-squares. That's how the phone finds the code, and error correction doesn't cover them.\n- The quiet zone. About four modules of blank space around it. Designers love to tuck it tight against other elements and that's what kills it.\n- Logo size. Error correction at H, logo no wider than about a quarter of the code.\n\nExport SVG, then test the printed piece on an iPhone and an Android, not just the screen preview."
+      }
+    },
+    {
+      "day": 6,
+      "quora": {
+        "question": "How safe are QR codes used for vcards? …can I use QR for contact details?",
+        "url": "https://www.quora.com/How-safe-are-QR-codes-used-for-vcards-can-I-use-QR-for-contact-details",
+        "link": false,
+        "answer": "Yes, you can, and it's one of the safer uses of a QR code.\n\nA vCard QR code holds your details as plain text: name, phone, email, company, website. When someone scans it, the phone shows the contact and asks whether to save it. Nothing opens in a browser and nothing runs, so there is very little for anyone to abuse.\n\nThe real safety question is about you, not the person scanning. Anything in the code can be read by anyone who sees it, including someone who photographs your card on a table. So:\n\n- Leave out your home address and personal mobile if the card goes to strangers.\n- Put a work number and work email in instead.\n\nA few practical limits:\n\n- Every field makes the code denser. Name, one phone, email, company and website is about right. A photo won't fit.\n- It's fixed. If you change jobs or numbers, you reprint.\n- Very old phones may need a separate scanner app to save contacts, but current iPhones and Android phones handle it in the camera.\n\nIf you want something you can update later, point the code at a contact page on your website instead, with a \"save contact\" button on it."
+      },
+      "reddit": {
+        "subreddit": "r/smallbusiness",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/smallbusiness/search/?q=business+card+qr&sort=new&t=month",
+        "look_for": "Someone asking what the QR code on their business card should link to, or whether it's worth adding.",
+        "title": null,
+        "body": "Think about what the person holding the card wants to do next. Nine times out of ten it's \"save this person's number\", so a code that adds you straight to their contacts beats one that opens your homepage.\n\nTwo ways to do that. A vCard code holds your details in the code itself, so it never expires and needs no website. The catch is you can't edit it, so a new number means new cards. Or link to a simple contact page with a save-contact button, which you can update later.\n\nKeep the vCard short (name, one phone, email, company, website) or the code gets dense and needs to be printed bigger. At least 2 cm wide, matte stock, and test a proof on two phones before the full order."
+      }
+    },
+    {
+      "day": 7,
+      "quora": {
+        "question": "Why don't QR codes work sometimes?",
+        "url": "https://www.quora.com/Why-dont-QR-codes-work-sometimes",
+        "link": false,
+        "answer": "There are two different failures, and they have different fixes.\n\nThe phone can't read the code at all:\n\n- Too small for the distance. A rough rule: the code should be about a tenth as wide as the distance people scan from, so a poster read from 2 metres needs a code about 20 cm wide.\n- Weak contrast. Pale grey on white, or a light code on a dark background, trips up many phone cameras. Dark on light is safest.\n- No margin. A QR code needs a blank border about four squares wide. Designs that run text or pictures right up to the edge break it.\n- Glare and curves. Gloss lamination, shop windows and codes wrapped around bottles all make it harder.\n- Damage in the wrong place. Error correction can rebuild scuffed or covered parts of the pattern, but the three big corner squares are how the phone finds the code at all. Cover one and it usually fails.\n- Too much data. A long link or a packed contact card makes the squares tiny.\n\nThe phone reads it, but nothing useful opens:\n\n- The code was a \"dynamic\" one from a service whose trial or plan ended.\n- The web page moved or was deleted.\n- The site is down.\n\nIf you scan and see the link, it's the second kind. Look at the address shown: if it's a QR company's short link rather than the business's own website, that's often the culprit."
+      },
+      "reddit": {
+        "subreddit": "r/printing",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/printing/search/?q=qr+code+not+scanning&sort=new&t=year",
+        "look_for": "Someone whose printed QR code won't scan, or a customer complaining a code on a finished job doesn't work.",
+        "title": null,
+        "body": "Usual suspects, in rough order of how often I'd bet on them:\n\n1. Too small for the distance. Up close needs 2 cm plus; on a poster, about a tenth of the reading distance.\n2. Quiet zone trimmed or crowded. Needs about four modules of blank space all round.\n3. Light-on-dark or low contrast. Lots of phone cameras won't read inverted codes.\n4. Rich black misregistration making the edges fuzzy. Single-plate K for codes.\n5. Ink spread on uncoated or kraft stock filling in the gaps between modules. Go bigger or shorten the content.\n6. Gloss lamination or foil reflecting the light.\n7. Something covering a corner square. Error correction doesn't protect those.\n\nIf it scans but opens nothing, that's not print. Look at the link it shows. If it's a QR company's short link, the customer's trial has probably run out."
+      }
+    },
+    {
+      "day": 8,
+      "quora": {
+        "question": "How do you generate dynamic QR code for free?",
+        "url": "https://www.quora.com/How-do-you-generate-dynamic-QR-code-for-free",
+        "link": true,
+        "answer": "Honest answer: properly free dynamic codes are rare, because a dynamic code needs a server to forward every scan, and someone pays for that.\n\nWhat you usually find under \"free dynamic QR code\":\n\n- A free trial. The code works for 7 or 14 days, then stops or shows a page asking for payment. Fine for a test, risky for anything printed.\n- A free tier with limits: a small number of codes, a scan cap, or ads before the redirect.\n- A genuinely free code from a provider with a paid plan behind it.\n\nBefore you print, check three things: what happens when the trial ends, whether there's a scan limit, and what happens to your codes if you later cancel.\n\nThere's also a do-it-yourself route that costs nothing if you have a website. Make a free static code pointing to an address on your own domain, such as yoursite.com/menu, and set that address to redirect wherever you want. You can change the redirect any time, and the code depends on nobody else. You lose the built-in scan counts, but you can add campaign tags to the link and see visits in your analytics.\n\n(I make EndureQR, so I'm biased: your first dynamic code there is free, and codes keep redirecting even if you cancel a paid plan later: https://endureqr.com/dynamic-qr-code-generator)"
+      },
+      "reddit": {
+        "subreddit": "r/marketing",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/marketing/search/?q=qr+code&sort=new&t=week",
+        "look_for": "A discussion about measuring QR codes in print or out-of-home campaigns, or whether QR attribution can be trusted. (r/marketing only allows accounts over 30 days old with 300+ karma.)",
+        "title": null,
+        "body": "The part people skip is giving every placement its own code. One code across the bus shelter, the flyer and the in-store poster tells you the campaign got scans, not which piece of media earned them.\n\nSo: unique tagged URL per placement, short enough to keep the code easy to scan. Then compare placements against each other in analytics rather than trusting the absolute numbers, because sessions undercount scans (consent banners, people bailing before load).\n\nFor offline-heavy campaigns I'd also run a second signal alongside it, like a placement-specific promo code or a short vanity URL printed under the code. Some people would rather type than scan, and you'll miss them otherwise.\n\nAnd look at what happens after the scan. A high scan count on a page with no clear next step is just expensive curiosity."
+      }
+    },
+    {
+      "day": 9,
+      "quora": {
+        "question": "Is it possible to overlay your Logo over a QR code, will the QR code still be scannable?",
+        "url": "https://www.quora.com/Is-it-possible-to-overlay-your-Logo-over-a-QR-code-will-the-QR-code-still-be-scannable",
+        "link": false,
+        "answer": "Yes, if you keep the logo modest and in the right place.\n\nIt works because QR codes carry spare data called error correction. There are four levels, L, M, Q and H, usually quoted as 7%, 15%, 25% and 30%. Those percentages describe how much of the data can be rebuilt, not how much of the picture you can cover. In practice you can hide noticeably less than 30% of the code's area, even at H.\n\nSo for a logo:\n\n1. Set error correction to H. Many generators do this automatically when you add a logo.\n2. Put the logo in the centre only. Never touch the three big corner squares: they are how the phone finds the code, and error correction doesn't protect them.\n3. Keep it to roughly a fifth to a quarter of the code's width. Because area grows with the square of width, that covers only a few percent of the code.\n4. Give the logo a plain white background, so it doesn't blend into the squares around it.\n5. Keep strong contrast: dark squares on a light background.\n\nThen test the printed version, not just the screen preview, on an iPhone and an Android phone, from the distance people will actually scan. If either struggles, shrink the logo before you change anything else."
+      },
+      "reddit": {
+        "subreddit": "r/restaurateur",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/restaurateur/search/?q=qr+scam&sort=new&t=year",
+        "look_for": "An owner worried about fake QR stickers on tables or payment codes, or a story about one turning up.",
+        "title": null,
+        "body": "It's a real thing. Someone sticks their own code over yours and it leads to a fake payment or \"order here\" page. A few habits make it hard to pull off:\n\n- Print the code under lamination or inside a table tent's sleeve, so a sticker on top looks obviously wrong.\n- Print your restaurant's name right under it, and say what it opens. Guests can then check the page matches.\n- Whoever sets the tables checks the codes as part of opening, same as wiping them down. Takes seconds.\n- For payment codes, keep them where staff can see them, and tell guests to check the payee name before paying.\n\nIf you find one, take it off, photograph it, and put a quick note on your socials so regulars know to look."
+      }
+    },
+    {
+      "day": 10,
+      "quora": {
+        "question": "What’s the recommended smallest size a QR code will scan off typical business card quality and most phone camera quality?",
+        "url": "https://www.quora.com/What-s-the-recommended-smallest-size-a-QR-code-will-scan-off-typical-business-card-quality-and-most-phone-camera-quality",
+        "link": false,
+        "answer": "For a business card, aim for at least 2 cm (about 0.8 in) across, and 2.5 cm if you have the room. A standard card has space for that next to the text.\n\nThe physical size is only half the story. What really matters is the size of each little square, and that depends on how much you put in the code:\n\n- A short web address makes a simple code with big squares. It scans fine at 2 cm.\n- A full contact card with name, two phones, email, address and website can have twice as many squares across. At the same size each square is tiny, and cheaper printing blurs them together. Give that one 2.5 to 3 cm, or trim the fields.\n\nA few things that help on cards:\n\n- Send the printer a vector file (SVG or PDF), not a screenshot.\n- Matte stock scans better than gloss or foil, which reflect light.\n- Keep a blank margin around the code of about four squares. Don't let the trim line or a border crowd it.\n- Dark on light. Light codes on dark cards fail on more phones.\n\nAnd print one proof before the box of 500. Try it on an older phone as well as a new one."
+      },
+      "reddit": {
+        "subreddit": "r/printing",
+        "type": "post",
+        "find": "https://www.reddit.com/r/printing/search/?q=qr+code&sort=new&t=month",
+        "look_for": "New text post (r/Printing allows print-related discussion posts; no links, no product mention).",
+        "title": "I deliberately damaged QR codes to see when they fail. Notes for anyone printing them",
+        "body": "I generated the same short link at all four error correction levels (L, M, Q, H), damaged the images in different ways, and decoded them in software (jsQR). A few things surprised me:\n\n- H is sold as \"30%\", but it survived a white block covering about 19% of the area in the centre, not 30%.\n- Cover one of the three big corner squares and every level failed, including H.\n- A strip trimmed off one edge broke codes at only 2 to 3% of the width, because it cuts through two corner squares.\n- Scattered dirt was far worse than one big block: about 1 to 3% of modules flipped at random was enough.\n- H needed 41 x 41 modules for the same link that was 29 x 29 at L, so the same print size means smaller squares.\n\nThese were clean digital images, not phone cameras, so real life is harsher.\n\nWhat's the most common reason a QR comes back to you from a client as not scanning?"
+      }
+    },
+    {
+      "day": 11,
+      "quora": {
+        "question": "How do QR code phishing scams work, and how can you spot a malicious QR code before scanning it?",
+        "url": "https://www.quora.com/How-do-QR-code-phishing-scams-work-and-how-can-you-spot-a-malicious-QR-code-before-scanning-it",
+        "link": true,
+        "answer": "You can't spot a bad QR code by looking at the pattern. A malicious one looks exactly like a safe one. What you can judge is the context and the link.\n\nHow the scams usually work:\n\n- A sticker over a real code on a parking meter, EV charger or restaurant table, leading to a fake payment page.\n- An email or letter with a QR code instead of a link (\"your parcel is held\", \"re-verify your account\"). Scanning moves you from a work computer with filters to your phone without them.\n- A fake payment code at a shop counter or on a marketplace.\n\nHow to protect yourself:\n\n1. Check for stickers or anything that looks stuck on top.\n2. Be suspicious of any code that arrives with urgency or a threat.\n3. Read the link your camera shows before you tap. Look at the domain itself: misspellings, odd endings, or a short link where you expected a big company's website.\n4. Never type a password or card number on a page you reached by scanning. Go to the official app or type the site address yourself.\n5. Pay with the payee name in view and check it on the payment screen.\n\n(I make EndureQR, so I'm biased: its free online scanner reads a code from a photo or screenshot and checks the link before you open it, without uploading the image: https://endureqr.com/qr-code-scanner)"
+      },
+      "reddit": {
+        "subreddit": "r/smallbusiness",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/smallbusiness/search/?q=qr+code+stopped+working&sort=new&t=month",
+        "look_for": "An owner whose printed QR code suddenly stopped working, or whose QR generator now wants payment to turn it back on.",
+        "title": null,
+        "body": "Classic trap. The generator didn't put your website in the code, it put its own short link, and that link now points at a paywall because a trial or plan ended. You can confirm it: scan it and look at the address your camera shows. If it's their domain, not yours, that's it.\n\nYour options, roughly:\n\n1. Pay for a month to get it working while you sort out replacements. Annoying, but sometimes cheapest if you have a lot printed.\n2. Ask them whether they'll redirect it for good if you cancel. Some will.\n3. Reprint, or use stickers over the old code on stock you already have.\n\nFor the replacement, use a static code that holds your own web address, or one pointing to a page on your own domain. Then nobody can switch it off but you."
+      }
+    },
+    {
+      "day": 12,
+      "quora": {
+        "question": "What are the benefits of using a WhatsApp QR code?",
+        "url": "https://www.quora.com/What-are-the-benefits-of-using-a-WhatsApp-QR-code",
+        "link": true,
+        "answer": "There are two kinds, and they're useful for different things.\n\nWhatsApp's own QR code (in the app's settings, next to your name) is for adding you as a contact. Good for people you meet in person.\n\nA click-to-chat code is built from a wa.me link, like wa.me/447700900123, optionally with a ready-written message. That's the one businesses usually want, and its benefits are practical:\n\n- The customer doesn't have to save your number first. One scan opens a chat with you.\n- You can prefill the first message, such as \"Hi, I saw your van and I'd like a quote\". You instantly know where the lead came from, and the customer doesn't have to think about what to type.\n- It works on anything printed: flyers, vans, shop windows, packaging, invoices.\n- Different messages on different flyers tell you which one works.\n\nA couple of tips. Write the number in international format with no plus sign, spaces or leading zero. Test it from a phone that doesn't have you saved. And print your number as text as well, for people who won't scan.\n\nIf you use WhatsApp Business, it also has its own short link and code in the business tools.\n\n(I make EndureQR, so I'm biased: there's a free WhatsApp link and QR generator here: https://endureqr.com/whatsapp-link-generator)"
+      },
+      "reddit": {
+        "subreddit": "r/AskMarketing",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/AskMarketing/search/?q=qr+code+packaging&sort=new&t=month",
+        "look_for": "Someone asking how to get more people to scan a QR code on packaging, a flyer or in-store material.",
+        "title": null,
+        "body": "Almost always it's the offer, not the code. People scan when they know exactly what they'll get and want it right now.\n\nCompare \"Scan to learn more\" with \"Scan for 3 recipes using this sauce\" or \"Scan to register your 2-year warranty\". The second ones answer \"why would I?\" before anyone asks.\n\nThen make sure the page delivers that exact thing on the first screen. If the code promises recipes and opens the homepage with a newsletter popup, people learn not to scan your stuff.\n\nSmaller stuff that still matters: big enough for where it's read (2 cm minimum up close), dark on light, not on a seam or tight curve, and placed where people are standing still with a free hand, not walking past."
+      }
+    },
+    {
+      "day": 13,
+      "quora": {
+        "question": "How do you create a QR code for an event?",
+        "url": "https://www.quora.com/How-do-you-create-a-QR-code-for-an-event",
+        "link": false,
+        "answer": "Start by deciding what someone should be able to do in the ten seconds after they scan. For most events that's one of these:\n\n- See the details and buy a ticket (an event page)\n- RSVP (a form)\n- Add it to their calendar\n- See the schedule or map on the day\n- Upload photos to a shared album\n\nThen:\n\n1. Point the code at a page you control. Event details change: venue, times, speakers. If the code opens your own page, you edit the page and every printed poster stays correct. Avoid linking straight to a file that you might replace.\n\n2. Size it for where it goes. Flyers and programmes: at least 2.5 cm. Posters and banners: about a tenth of the reading distance, so 20 cm for something read from 2 metres.\n\n3. Tell people what they get: \"Scan for the schedule\" beats a bare code.\n\n4. Test it where it will be used. Venues often have weak mobile signal, so keep the page light and fast.\n\nAfter the event, the same code can point to photos, a thank-you page or next year's date, as long as it opens a page you can update."
+      },
+      "reddit": {
+        "subreddit": "r/graphic_design",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/graphic_design/search/?q=qr+code+logo&sort=new&t=year",
+        "look_for": "A designer whose client wants their logo in the middle of a QR code, asking how big it can be.",
+        "title": null,
+        "body": "Smaller than clients expect. Set error correction to H, put the logo dead centre, and keep it to roughly a fifth to a quarter of the code's width. Because area goes with the square of width, that's only a few percent of the code, which leaves margin for blur and wear.\n\nThe 30% figure for H is about how much data can be rebuilt, not how much of the image you can cover. In practice you can hide a lot less than 30% of the area.\n\nAlso: give the logo a white knock-out so it doesn't blend into the modules, keep the three corner squares completely clear, and keep the quiet zone.\n\nThen scan the actual print from the real distance on an iPhone and an Android. If either hesitates, shrink the logo first."
+      }
+    },
+    {
+      "day": 14,
+      "quora": {
+        "question": "Is it possible for a QR code created for a website (from a QR website generator), stops working due to a change in the website's IP address?",
+        "url": "https://www.quora.com/Is-it-possible-for-a-QR-code-created-for-a-website-from-a-QR-website-generator-stops-working-due-to-a-change-in-the-websites-IP-address",
+        "link": false,
+        "answer": "No. A change of IP address won't break it.\n\nA normal (static) QR code for a website stores the web address, like https://example.com/menu, not the server's IP address. When someone scans it, the phone looks up the current IP for example.com, the same way a browser does when you type it in. Move to a new host and the code keeps working.\n\nWhat can break it:\n\n- The domain expires or you switch to a different domain without a redirect from the old one.\n- The page path changes, for example /menu becomes /our-menu, and the old address shows \"not found\". Set up a redirect from the old path.\n- The generator didn't encode your address at all. Some give you a short link on their own domain that forwards to your site. That's a dynamic code, and if their service ends, or your trial or plan does, the code stops even though your website is fine.\n\nTo check which kind you have, scan it and look at the address your camera shows before opening it. If it's your own website, you're safe from anything except your own domain and page changes. If it's the QR company's domain, your code depends on them."
+      },
+      "reddit": {
+        "subreddit": "r/Entrepreneur",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/Entrepreneur/search/?q=door+hangers&sort=new&t=month",
+        "look_for": "A thread about offline marketing for a local service business (flyers, door hangers, yard signs) and whether to add QR codes.",
+        "title": null,
+        "body": "If you're doing door hangers or flyers anyway, a QR code costs nothing extra and gives you one thing print never used to: knowing which drop worked.\n\nGive each neighbourhood or batch its own code with its own tagged link, then compare them. After a couple of rounds you know which streets are worth going back to.\n\nWhat makes people actually scan: a specific action next to it (\"Scan for a free quote\"), the code at least 2.5 cm wide, and a page that opens straight to that quote form, not your homepage.\n\nPrint your phone number big as well. Plenty of people, especially older homeowners, would rather call. The code is an extra door, not the only one."
+      }
+    },
+    {
+      "day": 15,
+      "quora": {
+        "question": "Does anyone here know how the best way to combine vcard contact information and social site/hyperlinks in ONE QR code?",
+        "url": "https://www.quora.com/Does-anyone-here-know-how-the-best-way-to-combine-vcard-contact-information-and-social-site-hyperlinks-in-ONE-QR-code",
+        "link": false,
+        "answer": "There are three ways to do it, and the right one depends on how much you want to include.\n\n1. A vCard code with a website field. A vCard can carry a URL, so you can put your site or your LinkedIn profile in it. The problem is that support for extra social profile fields varies between phones, and some only show one link. Every field also makes the code denser and harder to print small. Fine for name, phone, email and one link, not for six profiles.\n\n2. A link to a contact page. This is what most people end up doing. The code opens a simple mobile page with your photo, buttons for call, email and WhatsApp, your social links, and a \"save contact\" button that downloads a .vcf file into the phone's contacts. You get everything in one scan, the code stays small and easy to read, and you can update the page later without reprinting. A page on your own website works, and so do digital business card services.\n\n3. Two codes. One vCard, one link. It works, but people rarely scan both.\n\nIf you go with option 2, check that the page loads fast on mobile data and that the save-contact button works on both an iPhone and an Android phone."
+      },
+      "reddit": {
+        "subreddit": "r/realtors",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/realtors/search/?q=qr+code&sort=new&t=month",
+        "look_for": "An agent asking whether QR codes on sign riders or open house flyers get used, or how to set them up. Keep to marketing practice and don't name any software or vendor (sub rule 7).",
+        "title": null,
+        "body": "They get used when they're big enough and open something worth having. Most riders I see are too small for the pavement. Rough rule is code width about a tenth of the reading distance, so from 3 metres you want something near 30 cm.\n\nTwo other things that matter more than people think:\n\nThe destination. Portal listing pages change or disappear once a home sells, and then your sign points at nothing. Point it at a page you control, so after closing it can show your other listings or how to reach you.\n\nThe words. \"Scan for price, photos and viewing times\" will out-pull a bare code every time.\n\nAnd still print your number big. A lot of buyers would rather just call."
+      }
+    },
+    {
+      "day": 16,
+      "quora": {
+        "question": "What type of QR code, static or dynamic, is an ideal for printing in a business card?",
+        "url": "https://www.quora.com/What-type-of-QR-code-static-or-dynamic-is-an-ideal-for-printing-in-a-business-card",
+        "link": false,
+        "answer": "It depends less on the card and more on what the code contains and how long the cards will be in circulation.\n\nStatic works well when:\n- The code holds your contact details (a vCard) and they rarely change.\n- It links to a page on your own website. You can update that page whenever you like, so the code never needs to change.\n- You want zero dependence on any company. A static code works as long as the destination exists.\n\nDynamic makes sense when:\n- You're printing a big batch and your number, role or link may change before you hand them all out.\n- You want to know how many people actually scan the card.\n\nThe risk with dynamic is that every scan passes through the provider's server. If you stop paying, the trial ends, or the company shuts down, the codes on every card you've handed out can stop working. So before you choose one, find out what happens to your codes if you cancel.\n\nA simple rule: if you can point a static code at a page you own, do that. If you can't, and the details will change, choose a dynamic provider whose codes keep working after you stop paying.\n\nEither way, keep the code at least 2 cm wide and test a printed proof."
+      },
+      "reddit": {
+        "subreddit": "r/printing",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/printing/search/?q=variable+data+qr&sort=new&t=year",
+        "look_for": "Someone needing hundreds of unique QR codes for a variable data job (numbered tickets, labels, badges) and asking how to generate them.",
+        "title": null,
+        "body": "If it's going through InDesign anyway, Data Merge can make the QR codes for you from a column in the CSV. One row per record, the URL or text in a column, and it places a different code on each page or label. No loose image files to manage, and it's print-ready.\n\nBefore you set it up, check with the client whether those destinations will ever need to change after printing. If yes, they want dynamic codes, and those come from a QR service rather than InDesign.\n\nI make a QR tool, EndureQR, so take this with salt: it can turn a CSV into up to 500 dynamic codes on its paid plan. For plain static codes, though, the InDesign route is free and probably simpler.\n\nEither way, scan the first, last and a few random ones off the proof."
+      }
+    },
+    {
+      "day": 17,
+      "quora": {
+        "question": "If I hide my WiFi SSID, can people who scan my WiFi QR code still connect?",
+        "url": "https://www.quora.com/If-I-hide-my-WiFi-SSID-can-people-who-scan-my-WiFi-QR-code-still-connect",
+        "link": false,
+        "answer": "Usually yes, as long as the code was made with the \"hidden network\" option.\n\nA WiFi QR code is a short line of text containing the network name, the password, the security type and an optional hidden flag (written as H:true inside the code). That flag tells the phone not to expect the network to show up in the list of nearby networks, and to try connecting by name anyway. Without it, some phones look for the network, don't see it, and give up.\n\nSo:\n\n1. In your generator, tick \"hidden network\" or similar.\n2. Type the network name exactly, including capitals and spaces.\n3. Test the code on both an iPhone and an Android phone, as handling of hidden networks has differed between them.\n\nOne thing worth knowing: hiding the network name isn't much of a security measure. Devices that connect to a hidden network still send its name over the air, so it's easy to discover. What actually protects your network is a strong WPA2 or WPA3 password.\n\nAnd anyone with the QR code has that password, so for visitors, a separate guest network is the better move."
+      },
+      "reddit": {
+        "subreddit": "r/smallbusiness",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/smallbusiness/search/?q=wifi+password+customers&sort=new&t=month",
+        "look_for": "A café, salon or shop owner tired of giving out the WiFi password, or asking how to share it with customers.",
+        "title": null,
+        "body": "A WiFi QR sign fixes it. Customers point their camera at it and the phone joins, no typing.\n\nA few things I'd do:\n\n- Put customers on a separate guest network, not the one your till or card reader uses. The password sits in the code as plain text, so treat it as public.\n- Type the network name exactly when you make the code. It's case-sensitive.\n- If the network is hidden, the code needs the hidden-network option ticked or some phones won't find it.\n- Print the password in text underneath too, for laptops.\n\nThe code is fixed, so if you change the password you need a new sign. Some places change the guest password every few months and just reprint the sign the same day."
+      }
+    },
+    {
+      "day": 18,
+      "quora": {
+        "question": "How do I create a single QR code for an app download for both iOS and Android and track it?",
+        "url": "https://www.quora.com/How-do-I-create-a-single-QR-code-for-an-app-download-for-both-iOS-and-Android-and-track-it",
+        "link": true,
+        "answer": "A plain QR code can't do this by itself, because it holds one fixed link. Something has to check which phone is scanning at that moment and send it to the right store. You have two options.\n\n1. Build it yourself. Make a page such as yoursite.com/app that looks at the device and redirects: iPhones and iPads to the App Store, Android to Google Play, everything else to a normal page about the app. Then make a static QR code of that address. You can count visits to that page in your analytics.\n\n2. Use a dynamic QR code with device redirects. Many QR services offer this, and they count scans by device type for you.\n\nFor tracking installs rather than just scans, add campaign tags at the store end too:\n\n- App Store: create a campaign link in App Store Connect (it adds pt and ct parameters), then see results in App Analytics.\n- Google Play: add a referrer parameter with UTM values, which shows up in Play Console and your analytics tools.\n\nWhichever route you take, test it on a real iPhone, a real Android phone and a laptop before printing.\n\n(I make EndureQR, so I'm biased: its app download code does the iPhone/Android split and counts scans by device: https://endureqr.com/app-download-qr-code)"
+      },
+      "reddit": {
+        "subreddit": "r/AskMarketing",
+        "type": "post",
+        "find": "https://www.reddit.com/r/AskMarketing/search/?q=qr+code+scans&sort=new&t=month",
+        "look_for": "New text post. r/AskMarketing requires posts to be marketing questions, so post it as a genuine question and reply to answers.",
+        "title": "For QR codes in print, do you trust the QR platform's scan count or your analytics sessions?",
+        "body": "When a QR code goes through a redirect service, you get two numbers that never match: scans counted at the redirect, and sessions in GA4 from the tagged link.\n\nThe gap makes sense in theory. People close the tab before the page loads, consent banners drop anyone who declines analytics in the UK and EU, and repeat scans by the same person may count differently.\n\nBut when you report results for a print campaign, which number do you use? Do you report both, or only use one for comparing placements against each other?\n\nAnd has anyone found a sensible way to reconcile the two, or a typical ratio you expect between them?"
+      }
+    },
+    {
+      "day": 19,
+      "quora": {
+        "question": "What is the most effective way to integrate QR codes into retail product packaging?",
+        "url": "https://www.quora.com/What-is-the-most-effective-way-to-integrate-QR-codes-into-retail-product-packaging",
+        "link": false,
+        "answer": "The most effective packaging codes give a specific reason to scan and open something useful on a phone. Design and placement come after that.\n\nGood reasons to scan:\n- A how-to video or setup guide\n- Recipes or serving ideas\n- Full ingredients, allergens or care instructions that don't fit on the label\n- Warranty registration\n- Reorder or refill\n\nPut that reason next to the code: \"Scan for 3 recipes\" works far better than a bare code or \"Learn more\".\n\nPractical design points:\n- Place it on a flat panel, away from seams, folds and the tightest part of a curve.\n- At least 2 cm wide, more if it's meant to be scanned from the shelf.\n- Dark on light, with a clear margin about four squares wide.\n- Ask your printer for a proof on the actual material. Kraft paper and some films spread ink and soften the squares.\n\nPackaging sits in homes for years, so point the code at an address you control and can keep alive, not a campaign page that will vanish next spring.\n\nIt's also worth looking at GS1 Digital Link, the standard for QR codes that carry the product's barcode number. Retailers are moving towards scanning these at checkout, so one code could eventually serve both the till and the customer."
+      },
+      "reddit": {
+        "subreddit": "r/restaurateur",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/restaurateur/search/?q=google+reviews&sort=new&t=year",
+        "look_for": "An owner asking how to get more Google reviews from happy guests.",
+        "title": null,
+        "body": "Make it one tap, and ask at the right moment.\n\nGet the review link from your Google Business Profile (there's an \"ask for reviews\" or share option) and put it in a QR code on a small card: with the bill, on takeaway bags, by the till. \"Enjoyed it? Scan to leave us a review\" is plenty.\n\nTiming matters more than the card. The best moment is when someone says something nice. Whoever hears it says thanks, then \"it'd really help us if you put that on Google\", and points at the card.\n\nDon't offer a discount or freebie for reviews. Google's rules don't allow incentives and it can get reviews removed.\n\nAnd reply to the reviews you get, good and bad. People reading them notice."
+      }
+    },
+    {
+      "day": 20,
+      "quora": {
+        "question": "What size/resolution of a QR code should I target for my truck as an advertisement if I want people in cars behind me to be able to detect it using their smartphones?",
+        "url": "https://www.quora.com/What-size-resolution-of-a-QR-code-should-I-target-for-my-truck-as-an-advertisement-if-I-want-people-in-cars-behind-me-to-be-able-to-detect-it-using-their-smartphones",
+        "link": true,
+        "answer": "First, the awkward bit: the driver behind you shouldn't scan it at all. In the UK it's illegal to use a hand-held phone while driving, and many places have similar laws. So design it for passengers, and for people on foot when the truck is parked, which is when most vehicle codes actually get scanned.\n\nSize: use the 10:1 rule. The code should be about one tenth as wide as the scanning distance.\n\n- 2 m away: 20 cm\n- 3 m: 30 cm\n- 5 m: 50 cm\n\nA car stopped behind you at a light is usually a few metres back, so 30 to 50 cm on the rear doors is realistic.\n\nResolution doesn't really apply if you give the wrap company a vector file (SVG or PDF). It scales to any size with sharp edges. Avoid sending a small PNG that gets stretched.\n\nOther things that matter on a vehicle:\n- A flat panel, not across a door gap, handle or ribbed section\n- Dark code on a white, matte panel (gloss reflects sunlight)\n- Error correction level Q or H for road dirt\n- Short content, like a phone number or short web address, so the squares stay large\n- Your phone number in big text too\n\n(I make EndureQR, so I'm biased: its free size calculator does the distance maths: https://endureqr.com/qr-code-size-calculator)"
+      },
+      "reddit": {
+        "subreddit": "r/graphic_design",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/graphic_design/search/?q=qr+code+generator&sort=new&t=month",
+        "look_for": "A designer asking for a free QR code generator that exports SVG without a watermark or an expiry.",
+        "title": null,
+        "body": "Main thing to watch for: plenty of \"free\" generators don't put the client's URL in the code at all. They put their own short link, which dies when a trial runs out, and the client blames whoever designed the piece.\n\nSo whichever tool you use, scan the export before it goes anywhere and look at the address your phone shows. If it's the client's own domain, it's a static code and it'll work for as long as their site does. If it's the generator's domain, ask questions first.\n\nI make a QR tool, EndureQR, so take this with salt: static codes there are free with no sign-up and no watermark, and export SVG and PDF.\n\nAlso send the printer the SVG, not a PNG, and keep the quiet zone in your layout."
+      }
+    },
+    {
+      "day": 21,
+      "quora": {
+        "question": "Would a QR code interfere with a UPC bar code if printed on the same side of a small packaging header card?",
+        "url": "https://www.quora.com/Would-a-QR-code-interfere-with-a-UPC-bar-code-if-printed-on-the-same-side-of-a-small-packaging-header-card",
+        "link": false,
+        "answer": "They can share a side. Barcode readers look for their own patterns, so a QR code doesn't stop a UPC from being read. The real risks are about space and which code the scanner picks up first.\n\nWhat to watch:\n\n1. Quiet zones. A UPC needs blank margins on its left and right, and a QR code needs a blank border about four squares wide all round. On a small header card it's tempting to tuck them close together. Don't let either margin overlap the other code or any text.\n\n2. Checkout scanners. Many modern tills use imaging scanners that can read 2D codes. If both codes are in view, the scanner may read the QR first and fail to find a product. Keep them clearly apart, ideally on opposite ends of the card, and put the UPC where a cashier naturally presents it.\n\n3. Size. A UPC has minimum print dimensions. Squeezing it to make room for the QR causes more problems than the QR itself. Fit the UPC first, then the QR in the remaining space at 2 cm or more.\n\nIf you're selling through a big retailer, ask for their packaging barcode guidelines. And look at GS1 Digital Link: it lets one QR code carry the product number, and checkouts are moving towards reading it."
+      },
+      "reddit": {
+        "subreddit": "r/marketing",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/marketing/search/?q=are+qr+codes&sort=new&t=month",
+        "look_for": "A debate about whether QR codes are dead or whether people actually scan them.",
+        "title": null,
+        "body": "The code itself stopped being the barrier a while ago. Both iPhone and Android cameras read them natively, so nobody needs an app. What decides whether anyone scans is everything around it.\n\nCodes that get scanned are where people are standing still with a free hand and a reason: restaurant tables, waiting rooms, packaging at home, a bus stop with a countdown. Codes on billboards people drive past, or tiny ones in the corner of an ad with \"learn more\", get ignored. Then people conclude QR codes don't work.\n\nThe offer matters most. \"Scan to book a table for tonight\" is a different proposition from \"scan to visit our website\".\n\nIf you want a real answer for your audience, put a separate tagged code on each placement and compare."
+      }
+    },
+    {
+      "day": 22,
+      "quora": {
+        "question": "How do I generate a large batch of QR codes?",
+        "url": "https://www.quora.com/How-do-I-generate-a-large-batch-of-QR-codes",
+        "link": false,
+        "answer": "Put your data in a spreadsheet first, one row per code, with an ID column you can use for file names. Then pick a route:\n\n1. A bulk generator. Many online generators accept a CSV and return a zip of images. Check that they make static codes (your data in the code) unless you need to change destinations later, and that they export SVG or PDF if the codes are going to print.\n\n2. Design software. Adobe InDesign's Data Merge can place a different QR code on every page or label from a CSV column. That's handy for numbered tickets, badges or labels, as you get print-ready pages rather than loose images.\n\n3. A short script. In Python, with the qrcode library:\n\nimport csv, qrcode\nfor row in csv.DictReader(open(\"codes.csv\")):\n    qrcode.make(row[\"url\"]).save(row[\"id\"] + \".png\")\n\nA few things that save pain later:\n- Decide static or dynamic before you start. Static codes can't be edited after printing. Dynamic ones can, but depend on the provider.\n- Keep the content short. Long links make dense codes.\n- Name each file by its ID, not by row number.\n- Scan a random sample of the output, especially the first and last rows, before you send anything to print."
+      },
+      "reddit": {
+        "subreddit": "r/printing",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/printing/search/?q=qr+code+sticker&sort=new&t=year",
+        "look_for": "Someone printing QR codes on stickers or labels (vinyl, bottles, equipment) and asking about material, finish or size.",
+        "title": null,
+        "body": "Few things that matter more on labels than on paper:\n\nFinish: matte over gloss. Gloss laminate throws reflections straight into the camera, especially under shop lights.\n\nCurves: on bottles and tubes, keep the code narrow compared to the diameter so it doesn't wrap too far round, or orient it so the modules run along the length. A code bent around a tight curve reads like a distorted one.\n\nWear: if it'll be handled or outdoors, laminate it and ask the customer for error correction Q. Scratches and dirt land in scattered spots, which is the hardest damage for a code to recover from.\n\nSize: 2 cm minimum for close-up, more if the content is long.\n\nAnd keep it off seams and the overlap of wrap-around labels. A seam through the code splits it in two."
+      }
+    },
+    {
+      "day": 23,
+      "quora": {
+        "question": "Should QR codes and the mobile web be used for real estate? Why or why not?",
+        "url": "https://www.quora.com/Should-QR-codes-and-the-mobile-web-be-used-for-real-estate-Why-or-why-not",
+        "link": false,
+        "answer": "Yes, where they close the gap between \"that looks interesting\" and the details someone wants right now. A buyer walking past a house wants the price, photos and how to book a viewing, and a QR code can get them there in one scan.\n\nWhere they earn their place:\n- Sign riders, linking to the listing page\n- Window cards in the agency office, so passers-by can browse after hours\n- Open house flyers and feature sheets, linking to floor plans or a virtual tour\n- An open house sign-in form, instead of a clipboard\n\nWhere they go wrong:\n- Too small. A sign read from the pavement 3 metres away needs a code about 30 cm wide. Most riders are too small for the distance.\n- Pointing at a page that disappears. Listing portal pages change or vanish once a property sells. Point the code at a page you control, so after the sale it can show similar homes or your contact details.\n- A slow page. People scan standing on the street on mobile data. Photos should load fast and the phone number should be one tap away.\n- No reason given. \"Scan for price and photos\" gets far more scans than a bare code.\n\nDone well, they're cheap and useful. Done badly, they're decoration."
+      },
+      "reddit": {
+        "subreddit": "r/smallbusiness",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/smallbusiness/search/?q=van+wrap+qr&sort=new&t=year",
+        "look_for": "An owner getting a van wrap or vehicle signage and asking about adding a QR code.",
+        "title": null,
+        "body": "Worth doing, but design it for people on foot, not drivers. The ones who scan are neighbours watching you work, people in the car park, passengers. Nobody should scan while driving.\n\nSize is where most go wrong. Rule of thumb is the code about a tenth as wide as the distance, so 20 to 30 cm on the side and rear doors for someone a few metres away.\n\nPut it on a flat panel at eye level, not across a door gap, handle or ribbed section. Dark code on a white matte panel, even on a dark van, because gloss vinyl catches the sun. Keep the content short, like a phone number or a quote page on your own site.\n\nAnd still put the phone number in big letters. Plenty of people would rather just ring."
+      }
+    },
+    {
+      "day": 24,
+      "quora": {
+        "question": "How can you print event name badges that have a QR code included?",
+        "url": "https://www.quora.com/How-can-you-print-event-name-badges-that-have-a-QR-code-included",
+        "link": false,
+        "answer": "First decide what the code on the badge should do, because it changes how you make it:\n\n- Contact sharing: each badge holds that person's vCard (name, company, email), so other attendees scan it to save the contact. No special app is needed.\n- Check-in or lead scanning: each badge holds an attendee ID that your registration or lead-retrieval system recognises.\n\nThen the production side:\n\n1. Put attendees in a spreadsheet, one row each, with a column for the QR content.\n2. Merge. InDesign's Data Merge can create a QR code from a column. Microsoft Word can too, using a mail merge with a barcode field that supports QR. Many badge and registration platforms also generate them for you.\n3. Size it for arm's length. People scan badges from 30 to 50 cm, so make the code 3 to 4 cm wide, and keep vCards short so the squares stay large.\n4. Place it where the lanyard clip, a flipped badge or a jacket won't cover it. Printing it on both sides helps.\n5. Print on matte card. Glossy pouches reflect overhead lights.\n\nPrint five sample badges, scan them with a few different phones under the venue's lighting, and only then run the full list."
+      },
+      "reddit": {
+        "subreddit": "r/AskMarketing",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/AskMarketing/search/?q=qr+code+landing+page&sort=new&t=month",
+        "look_for": "Someone asking where a QR code should send people, homepage versus a dedicated landing page.",
+        "title": null,
+        "body": "Not the homepage, almost ever. Someone who scanned a code was promised something specific, and the homepage makes them hunt for it.\n\nWhat works better:\n\n- A page that delivers exactly what the code promised on the first screen. Promised a discount, show the discount.\n- Built for a phone first. They're standing up, maybe on patchy mobile data, so keep it light and fast.\n- One obvious next step: book, buy, claim, call. Not a menu of options.\n- No popups before the content. A newsletter box on a phone is the fastest way to lose them.\n\nUse your own domain for the address, with a tag so you can see the traffic in analytics. That way you can tweak the page after printing without changing the code."
+      }
+    },
+    {
+      "day": 25,
+      "quora": {
+        "question": "What is quishing, and how can you defend against it?",
+        "url": "https://www.quora.com/What-is-quishing-and-how-can-you-defend-against-it",
+        "link": false,
+        "answer": "Quishing is phishing with a QR code. Instead of a dodgy link in an email, the attacker gives you a code to scan, which leads to a fake login or payment page.\n\nIt works for two reasons. People can't read a QR code by eye, so they trust it. And scanning moves the victim from a work laptop, where email filters and security tools check links, to a personal phone that has none of that.\n\nCommon forms:\n- Emails saying \"scan to re-verify your account\" or \"scan to view the document\"\n- Stickers over real codes on parking meters, EV chargers and restaurant tables\n- Letters or cards about parcels, fines or refunds\n\nFor individuals:\n1. Treat a QR code like a link from a stranger.\n2. Read the address your camera shows before opening it.\n3. Never log in or pay on a page you reached by scanning. Open the official app or type the address yourself.\n4. Check public codes for stickers.\n\nFor businesses that display codes:\n- Print your business name next to payment codes so customers can check the payee.\n- Put codes behind glass or a counter where staff can see them.\n- Check signs and tables regularly for stuck-on stickers.\n\nFor organisations: include QR codes in phishing training, and give staff an easy way to report suspicious ones."
+      },
+      "reddit": {
+        "subreddit": "r/restaurateur",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/restaurateur/search/?q=table+qr&sort=new&t=year",
+        "look_for": "An owner whose table QR codes are slow or awkward to scan, or asking how to set up table tents or stickers.",
+        "title": null,
+        "body": "Most table code problems come down to three things.\n\nSize. Guests scan from where they sit, 30 to 40 cm away. Under 3 cm wide and some phones struggle, especially older ones.\n\nLight. Dim rooms plus gloss lamination is the worst combination, as the camera picks up the reflection of the pendant lights. Matte laminate, and black on white for the code, even if the rest of the tent is on brand colours.\n\nAngle. A flat sticker in the middle of a four-top means half the table scans upside down at an angle. A tent or stand facing the seats works better.\n\nPrint a short web address under the code too, for anyone whose camera won't cooperate. And keep the code's white margin clear of design elements."
+      }
+    },
+    {
+      "day": 26,
+      "quora": {
+        "question": "Can you print a QR code on fabric?",
+        "url": "https://www.quora.com/Can-you-print-a-QR-code-on-fabric",
+        "link": false,
+        "answer": "Yes, but fabric is the hardest surface a QR code can live on. It stretches, creases, curves over the body and goes through the wash. A few things make it work.\n\nMethod:\n- Screen printing is the most reliable, with solid ink and crisp edges, and lasts in the wash.\n- Heat transfer vinyl gives very sharp edges, good for a few items.\n- Direct to garment is fine on light cotton but can soften fine detail. Order a sample.\n- Embroidery is hardest, because thread can't make sharp square corners. Make it big and short, and test a sew-out first.\n\nSize: people scan a shirt from 1 to 2 metres, so a chest print needs 8 to 10 cm, and a back print 20 to 25 cm.\n\nPlacement: the upper chest or upper back, which stay flattest when someone moves. Keep it off seams, pockets and the stomach area, and keep the three corner squares clear of collars and hems.\n\nColour: dark code on a light background. On a dark garment, print a pale panel first and put a dark code on top. That panel also gives you the blank margin a code needs.\n\nUse a short link, error correction level Q if you can, send the printer a vector file, and point the code at a page you control, as clothes get worn for years."
+      },
+      "reddit": {
+        "subreddit": "r/graphic_design",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/graphic_design/search/?q=qr+code+packaging&sort=new&t=year",
+        "look_for": "A designer placing a QR code on packaging or a label (bottle, box, pouch) and asking about size or placement.",
+        "title": null,
+        "body": "Treat it like the barcode: functional first, then make it fit the design.\n\nPlacement: a flat panel, away from folds, seams, the glue flap and the tightest part of any curve. On a bottle, keep it narrow compared to the diameter.\n\nSize: 2 cm minimum. More if the link is long, because more data means smaller modules.\n\nColour: dark on light. If the pack is dark, give the code a light panel. That panel also gives you the quiet zone, which needs to be about four modules wide.\n\nMaterial: kraft and uncoated stocks spread ink, so modules bleed together. Go bigger, keep the content short, and ask for a proof on the real substrate.\n\nAnd put a line next to it saying what it opens. \"Scan for recipes\" gets scanned. A bare code mostly doesn't."
+      }
+    },
+    {
+      "day": 27,
+      "quora": {
+        "question": "Is there any free digital business card QR code generator that allows me unlimited scans?",
+        "url": "https://www.quora.com/Is-there-any-free-digital-business-card-QR-code-generator-that-allows-me-unlimited-scans",
+        "link": true,
+        "answer": "Yes, but read the small print, because \"free\" often comes with a catch that only shows up after you've printed.\n\nWhat to check before you commit:\n\n1. Scan limits. Some free plans stop working after a set number of scans per month.\n2. Trial expiry. Some cards go offline, or show a \"subscribe\" page, after 7 or 14 days.\n3. What happens if you cancel. If you ever pay and then stop, do your printed codes keep working?\n4. A \"save contact\" button. The whole point is that people can add you to their phone in one tap.\n5. No app for the scanner. The card should open in any phone's browser.\n6. Editing. You should be able to change your number or job title without a new code.\n\nThere's also a no-strings alternative: a static vCard QR code. It holds your details in the code itself, so there's no server, no scan limit and no expiry. The downside is that you can't edit it, and there's no page with your photo or social links.\n\nMany people use both: a static vCard code on paper, and a digital card for email signatures and events.\n\n(I make EndureQR, so I'm biased: your first digital business card there is free, with unlimited scans and a save contact button: https://endureqr.com/digital-business-card)"
+      },
+      "reddit": {
+        "subreddit": "r/smallbusiness",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/smallbusiness/search/?q=digital+business+card&sort=new&t=month",
+        "look_for": "Someone asking whether digital business cards are worth it versus paper ones, or which kind to use.",
+        "title": null,
+        "body": "I'd do both rather than pick. Paper still works when you're handing something over in person, and a QR code on the paper card turns it into the digital one.\n\nThe bit that actually matters is how fast someone gets you into their phone. Whatever you choose should open in a normal phone browser with no app, and have a save contact button that adds your name, number and email in one tap. If the other person has to install something, they won't.\n\nNFC cards are neat but don't work on every phone, and some people don't know to tap. A QR code works on basically any phone camera now.\n\nIf the digital card is a hosted service, check what happens if you stop paying before you print 500 cards pointing at it."
+      }
+    },
+    {
+      "day": 28,
+      "quora": {
+        "question": "Why should restaurants use a menu QR code?",
+        "url": "https://www.quora.com/Why-should-restaurants-use-a-menu-QR-code",
+        "link": false,
+        "answer": "Not every restaurant should, but there are good reasons for many of them.\n\nWhere a QR menu helps:\n- Prices and dishes change without reprinting. Specials, sold-out items and price rises go live straight away.\n- You can show more than paper allows: photos, full allergen information, and a menu in several languages for tourists.\n- It can link to ordering and paying at the table, which helps busy places turn tables faster.\n- It's handy for takeaway: a code on the window or bag lets people browse later.\n\nWhere it hurts:\n- Some guests hate it, especially older diners and anyone treating the meal as a night out. A phone on the table changes the feel.\n- Weak signal or dead batteries leave people stuck.\n- A PDF of the printed menu is painful to read on a phone.\n\nSo the restaurants that do it well treat the QR menu as an addition, not a replacement. They keep paper menus on request, make the online version a proper mobile page, put the code where it's visible without hunting, and say what it opens (\"Menu and allergens\").\n\nA fine-dining room might skip it entirely. A busy café with a changing menu and lots of tourists probably shouldn't."
+      },
+      "reddit": {
+        "subreddit": "r/AskMarketing",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/AskMarketing/search/?q=direct+mail&sort=new&t=month",
+        "look_for": "Someone asking how to measure response from postcards or direct mail, with or without QR codes.",
+        "title": null,
+        "body": "Use more than one response path and give each version its own identifier.\n\nQR code with a tagged link per version or list segment, so you see who scanned what. Next to it, a short typed URL (yoursite.com/spring) for people who won't scan, and a promo code for anyone who calls or comes in. Each tells you about a different part of the audience.\n\nThen expect the QR numbers to undercount. Some people keep the card and type the site name into Google weeks later, and that shows up as organic search.\n\nIf you can, hold back a random slice of the list that gets nothing. Comparing sales from mailed versus held-back addresses is the only way to see the real lift, rather than just the people who used your tracked routes."
+      }
+    },
+    {
+      "day": 29,
+      "quora": {
+        "question": "How do you track scans of a QR code on printed flyers back to a specific campaign in GA4?",
+        "url": "https://www.quora.com/How-do-you-track-scans-of-a-QR-code-on-printed-flyers-back-to-a-specific-campaign-in-GA4",
+        "link": false,
+        "answer": "Use UTM parameters on the link inside the code. GA4 reads them automatically.\n\n1. Build the link. For example:\nyoursite.com/offer?utm_source=flyer&utm_medium=print&utm_campaign=spring_sale\nAdd utm_content if you have several versions (for example the area each batch was delivered to).\n\n2. Make one code per version. Different flyers, different areas, different events each get their own link and code. That's how you'll compare them.\n\n3. Keep the code small and readable. Long UTM links make dense codes. Either keep the values short, or create a short address on your own site, like yoursite.com/f1, that redirects to the full tagged link. Make sure the redirect keeps the query string.\n\n4. Find it in GA4. Reports, Acquisition, Traffic acquisition, and set the dimension to Session campaign or Session source/medium. Explorations give you more detail.\n\n5. Test before printing. Scan the code and check GA4's Realtime report shows the visit with your source.\n\nTwo caveats. GA4 counts sessions, not scans, so someone who scans but closes the page before it loads won't appear. And in the UK and EU, visitors who decline analytics cookies won't be counted, so treat the numbers as a floor, not a total."
+      },
+      "reddit": {
+        "subreddit": "r/printing",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/printing/search/?q=qr+code+customer&sort=new&t=year",
+        "look_for": "A print shop asking how to protect themselves when customers supply QR codes (codes that later stop working, wrong links, complaints after delivery).",
+        "title": null,
+        "body": "Check every supplied code before it goes to plate, and get the customer to sign off on where it goes.\n\nScan it and read the address it opens, not just whether it opens. Three things to flag:\n\n1. It's a QR company's short link, not the customer's own domain. That's often a trial dynamic code, and it may stop working in a week or two. Tell them in writing.\n2. It points to a staging site, a file-share link or the wrong page.\n3. It's a screenshot or low-res JPEG. Ask for SVG or PDF.\n\nI make a QR tool, EndureQR, so take this with salt: it has a free scanner that reads a code from an image file and checks the link before opening it, nothing uploaded. Handy for checking proofs on a desktop. Your phone camera does the basic job too."
+      }
+    },
+    {
+      "day": 30,
+      "quora": {
+        "question": "How do I create my own QR code for my small business? Is there a free version?",
+        "url": "https://www.quora.com/How-do-I-create-my-own-QR-code-for-my-small-business-Is-there-a-free-version",
+        "link": true,
+        "answer": "Yes. For most small businesses a free static QR code does everything you need, and it never expires.\n\nHow to do it:\n1. Decide what it should open: your website, booking page, Google review link, WiFi, a WhatsApp chat or your contact details.\n2. Pick that type in a QR generator and paste in your details.\n3. Download SVG or PDF for printing (it stays sharp at any size), or PNG for screens and social posts.\n4. Print it at least 2 cm wide for close-up items, bigger for signs, and test it on two phones.\n\nWhat to look out for, because \"free\" varies a lot:\n- Codes that expire. Some sites give you a \"dynamic\" short link that stops working when a 7- or 14-day trial ends. Scan your code before printing and check that the link it shows is your own address, not the generator's.\n- Sign-up walls just to download.\n- Watermarks or low-resolution files.\n\nWhen might you pay? Only if you need to change where a printed code points, or want scan counts. Even then, you can point a free static code at a page on your own website and update that page whenever you like.\n\n(I make EndureQR, so I'm biased: its generator is free, needs no sign-up and adds no watermark: https://endureqr.com/qr-code-generator)"
+      },
+      "reddit": {
+        "subreddit": "r/marketing",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/marketing/search/?q=trade+show&sort=new&t=month",
+        "look_for": "A thread about trade show or conference booth marketing, lead capture, or booth signage.",
+        "title": null,
+        "body": "A booth code gets scanned when it's big, at eye level, and opens one thing.\n\nSize it for the aisle. People read your back wall from 2 to 3 metres, so the code wants to be 20 to 30 cm wide, not a tiny square on a pull-up banner's bottom corner.\n\nPick one action: book a demo slot, get the deck, save a rep's contact. A homepage with a navigation bar loses people while they're walking.\n\nVenue signal is often terrible, so test the page on mobile data in the hall during set-up and keep it light.\n\nSeparate codes on the banner, the handout and the staff badges tell you which one actually earned the scans. Have staff carry their own contact code on their phone screen for conversations that start away from the booth."
+      }
+    }
+  ]
+}

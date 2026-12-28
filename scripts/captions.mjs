@@ -2,10 +2,11 @@
 export const SITE = (process.env.SITE_URL || "https://endureqr.com").replace(/\/$/, ""); // caption links
 export const MEDIA = (process.env.MEDIA_BASE || "https://cmsdev55.github.io/endureqr-social/media").replace(/\/$/, "");
 
-export const mediaId = (day) => `d${String(day).padStart(2, "0")}`;
+/** Media file id: d01 for series 1, s2-d01 for series 2 (so a new month never overwrites old files) */
+export const mediaId = (day, series) => `${series && series !== "s1" ? `${series}-` : ""}d${String(day).padStart(2, "0")}`;
 
-export function mediaFor(post) {
-  const id = mediaId(post.day);
+export function mediaFor(post, series) {
+  const id = mediaId(post.day, series);
   return post.format === "reel"
     ? { video: `${MEDIA}/${id}.mp4`, cover: `${MEDIA}/${id}-cover.jpg` }
     : { images: post.slides.map((_, i) => `${MEDIA}/${id}-${i + 1}.jpg`) };
@@ -17,7 +18,7 @@ export function captionsFor(post, hashtagsBase = []) {
   // X charges ~13× more for a post that contains a link, so by default the link stays in the profile bio
   const xLink = process.env.X_INCLUDE_LINK === "true" ? `\n\n${link}` : "";
   return {
-    ig: `${post.caption}\n\n🔗 Free guide: link in bio (${link.replace(/^https:\/\//, "")})\n\n${tags}`,
+    ig: `${post.caption}\n\n🔗 ${post.link === "/" ? "endureqr.com, link in bio" : `Free guide: link in bio (${link.replace(/^https:\/\//, "")})`}\n\n${tags}`,
     fb: `${post.caption}\n\n🔗 ${link}\n\n${tags}`,
     x: post.x ? `${post.x}${xLink}` : null,
     marker: post.caption.split("\n")[0].slice(0, 40),

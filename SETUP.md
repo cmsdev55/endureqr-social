@@ -66,11 +66,11 @@ github.com/cmsdev55/endureqr-social → **Settings** → **Secrets and variables
 
 | Name | Value |
 |---|---|
-| `SOCIAL_START_DATE` | Jis din Day 1 post ho, format `2026-11-06` (UTC date) |
+| `SOCIAL_START_DATE` | Sirf purane format ke liye. Ab Day 1 `posts.json` ke `start` se aata hai (series 2: `2027-01-01`) |
 
 ## Step 5: Test karo
 
-1. Images GitHub Pages pe live hain. Check: <https://cmsdev55.github.io/endureqr-social/media/d01-1.jpg> khulni chahiye.
+1. Images GitHub Pages pe live hain. Check: <https://cmsdev55.github.io/endureqr-social/media/s2-d03-1.jpg> khulni chahiye.
 2. GitHub → **Actions** → **Daily social post** → **Run workflow** → `day` = 1, **Dry run** ✅ → Run. Log mein caption aur links dikhenge.
 3. Sab theek ho to dobara Run workflow, `day` = 1, Dry run ❌ → Instagram aur Facebook pe post ho jayegi.
 4. Us ke baad kuch karne ki zaroorat nahi: har roz khud chalega. Ek hi din ka post do dafa nahi jata (script pehle check karta hai).
@@ -86,63 +86,47 @@ github.com/cmsdev55/endureqr-social → **Settings** → **Secrets and variables
 
 ---
 
-## Reels: ab poori tarah automatic (original music ke saath)
+## Reels: poori tarah automatic (original music ke saath)
 
 Har reel mein **apna banaya hua background music** hai (`scripts/music.mjs`, code se bana, kisi gaane ya library se
 nahi), is liye copyright ki wajah se reel kabhi mute nahi hogi. Mood `posts.json` ke `sound` se aata hai:
-upbeat, calm ya tense (scam alert). Workflow reels Instagram aur Facebook dono pe khud post karta hai
-(variable `SOCIAL_REELS_AUTO` = `ig,fb`). Aap ko kuch nahi karna.
-
-- Naye reels: `npm run render` music khud laga deta hai. Sirf music dobara banana ho: `npm run music` (ya `npm run music -- 5`).
-- Kabhi kisi reel pe Instagram ka trending sound haath se lagana ho: `SOCIAL_REELS_AUTO` = `fb`, phir
-  [REELS.md](REELS.md) aur reminder workflow (Actions → **Reel reminder** → **Enable workflow**) wapas kaam karte hain.
+upbeat, calm ya tense (scam alert). Series 2 mein `posts.json` ka `reelsAuto` = `["ig","fb"]` hai, is liye reels
+Instagram aur Facebook dono pe khud jati hain (`SOCIAL_REELS_AUTO` variable ki zaroorat nahi). Aap ko kuch nahi karna.
 
 ---
 
-## X (Twitter): roz email reminder, haath se post (free) ← abhi yehi chal raha hai
+## Roz ka reminder: X + Quora + Reddit (free, haath se post) ← series 2 (Jan 2027) se
 
-Har subah ~8 baje (Pakistan) **X reminder** workflow aap ko GitHub issue assign karta hai, aur GitHub us ka **email**
-bhejta hai (aur GitHub app pe notification). Email mein:
+Har subah ~6 baje (Pakistan) **Daily reminder** workflow aap ko **ek** GitHub issue assign karta hai, aur GitHub us ka
+**email** bhejta hai (aur GitHub app pe notification). Us mein teen hisse hain:
 
-1. **"Open X with today's text already filled in"** link: dabao, X khulega, text likha hua hoga.
-2. Images / video ke links: save karke X mein 🖼️ se lagao.
-3. Post karo, ya 🕒 se shaam 7 baje schedule karo.
+1. **X:** "Open X with the text already filled in" link (dabao, X khulega, text likha hua hoga), aur images / video ke
+   links (save karke X mein 🖼️ se lagao). Link text mein hai: haath se post karne ke paise nahi lagte.
+2. **Quora:** aaj ka sawal (link) aur poora tayyar jawab. Copy karo, "Answer" dabao, paste karo, apne andaaz mein
+   thoda badlo, Post. 30 mein se sirf 8 jawab mein EndureQR ka link hai ("I make EndureQR" line ke saath: woh line
+   rehne do).
+3. **Reddit:** kis subreddit mein kya dhoondna hai (search link) aur tayyar reply. 30 mein se 2 din naya post hai.
+   ⚠️ **Reddit wala text hamesha apne lafzon mein dobara likho.** Kai subreddits AI jaisa likha hua hata dete hain,
+   aur hataye gaye posts account ko nuqsan dete hain. Sirf 3 din EndureQR ka zikr hai, woh bhi "I make it" ke saath.
 
-Haath se post karne ke paise nahi lagte, is liye reminder wale text mein guide ka link bhi hai. Agle din purana
-reminder khud close ho jata hai.
+Saare sawal aur jawab `community.json` mein hain, X wale text `posts.json` ke `x` mein. Agle din purana reminder khud
+close ho jata hai. Instagram aur Facebook ke liye kuch nahi karna: woh khud post hote hain.
 
-**Setup (2 minute):**
-- Kuch nahi: push hote hi workflow chalne lagta hai (`SOCIAL_START_DATE` pehle se set hai).
-- Email nahi aa raha? github.com → profile photo → **Settings → Notifications** → "Participating, @mentions and
+- **Setup:** kuch nahi, push hote hi chalne lagta hai. Pehla reminder 1 Jan 2027 ko aayega.
+- **Email nahi aa raha?** github.com → profile photo → **Settings → Notifications** → "Participating, @mentions and
   custom" mein **Email** ✅ hona chahiye, aur upar wala email woh ho jo aap check karte ho. Spam folder bhi dekh lo.
-- Test: **Actions → X reminder → Run workflow** (Dry run ❌) → turant issue + email.
+- **Test:** **Actions → Daily reminder → Run workflow** (day: 1, Dry run ✅) → log mein reminder dikh jayega.
+  Dry run ❌ se chalao to turant issue + email.
 
-`SOCIAL_PLATFORMS` mein `x` **mat** daalna jab tak paid API (neeche) use na karni ho, warna X pe do dafa post hoga.
-
----
-
-## Quora: roz email mein sawal + tayyar jawab (free)
-
-5 Dec 2026 se 30 din tak, har subah ~8:30 baje (Pakistan) **Quora reminder** workflow aap ko GitHub issue assign
-karta hai, aur GitHub us ka **email** bhejta hai. Email mein:
-
-1. Aaj ke Quora sawal ka link.
-2. Poora jawab: copy karo, Quora pe "Answer" dabao, paste karo, 2-3 lafz apne andaaz mein badlo, aur Post karo.
-3. Chhota extra kaam (upvote, comments ka jawab; har hafte ek alag kaam).
-
-30 mein se sirf 6 jawab mein EndureQR ka link hai (disclosure ke saath), baqi sirf madad ke liye. Saare sawal aur
-jawab `quora.json` mein hain. Profile: quora.com/profile/Armaghan-22.
-
-- **Setup:** kuch nahi, push hote hi chalne lagta hai. Email na aaye to upar X wale hisse ki Notifications settings dekho.
-- **Test:** **Actions → Quora reminder → Run workflow** (day: 1, Dry run ✅) → log mein reminder dikh jayega.
-- **Band karna:** **Actions → Quora reminder → ⋯ → Disable workflow**. 30 din baad ye khud kuch nahi bhejta.
+`SOCIAL_PLATFORMS` mein `x` daalne se bhi X pe auto-post nahi hoga: series 2 ke `posts.json` mein `autoPlatforms` =
+`["ig","fb"]` hai, taake X pe do dafa post na ho.
 
 ---
 
 ## X (Twitter) auto-posting (optional, paid API)
 
 Agar baad mein haath se post karna mushkil lage: wahi daily workflow X pe khud bhi post kar sakta hai. Phir
-**Actions → X reminder → ⋯ → Disable workflow** kar dena. Har din ka X wala text `posts.json` mein `x` field mein hai (280 characters
+`posts.json` ke `autoPlatforms` mein `"x"` add karna, aur reminder ka X wala hissa ignore karna. Har din ka X wala text `posts.json` mein `x` field mein hai (280 characters
 ke andar). Carousel ki pehli 4 images jati hain (X 4 se zyada nahi leta), reels video ban ke jati hain.
 
 **Kharcha (zaroor parhein):** Feb 2026 se X API naye developers ke liye free nahi. Pay-per-use hai: takreeban
@@ -199,5 +183,6 @@ karne deta hai wo limit badalti rehti hai.
 
 ## Agle 30 din
 
-Day 30 ke baad script kuch post nahi karega aur log mein bata dega. Mujhe kehna "next 30 posts bana do": main
-`posts.json` mein day 31–60 add karke `npm run render` chala dunga.
+Day 30 ke baad script kuch post nahi karega aur log mein bata dega. Mujhe kehna "next 30 posts bana do": main naya
+`posts.json` (naya `series`, jaise `s3`, aur naya `start`) aur naya `community.json` bana ke render kar dunga.
+Purani files `archive/` mein chali jati hain; media files ka prefix alag hota hai, is liye kuch overwrite nahi hota.

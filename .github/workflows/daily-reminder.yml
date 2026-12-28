@@ -1,15 +1,19 @@
-name: Reel reminder
+name: Daily reminder
 
-# The day before each reel day, opens a GitHub issue assigned to you, so GitHub emails you and notifies the
-# GitHub app: "Tomorrow: Day N reel for Instagram". A day ahead because GitHub often starts scheduled runs hours
-# late. Close the issue once the reel is scheduled.
+# Every morning, opens ONE GitHub issue assigned to you with what to post by hand today: the X post (text +
+# one-click "open in X" link + images), a Quora question with a drafted answer, and a Reddit comment or post
+# (community.json). GitHub emails it and notifies the GitHub app. Instagram + Facebook post by themselves
+# (social-post.yml). GitHub often starts scheduled runs hours late, so it is triggered three times:
+# 5:41, 7:11 and 8:41 am Pakistan time. The first run sends the reminder; later ones see it exists and skip.
 on:
   schedule:
+    - cron: "41 0 * * *"
+    - cron: "11 2 * * *"
     - cron: "41 3 * * *"
   workflow_dispatch:
     inputs:
       day:
-        description: "Reel day to remind about (1–30). Leave empty for tomorrow's."
+        description: "Day to remind about (1–30). Leave empty for today's."
         required: false
       dry_run:
         description: "Dry run (show the reminder, create nothing)"
@@ -29,8 +33,10 @@ jobs:
         with:
           sparse-checkout: |
             posts.json
-            scripts/reel-reminder.mjs
+            community.json
+            scripts/daily-reminder.mjs
             scripts/captions.mjs
+            scripts/x.mjs
           sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v5
         with:
@@ -38,11 +44,10 @@ jobs:
       - name: Remind
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          SOCIAL_START_DATE: ${{ vars.SOCIAL_START_DATE }}
           DAY: ${{ inputs.day }}
           DRY_RUN: ${{ inputs.dry_run }}
         run: |
           ARGS=()
           if [[ "$DAY" =~ ^[0-9]+$ ]]; then ARGS+=(--day "$DAY"); fi
           if [ "$DRY_RUN" = "true" ]; then ARGS+=(--dry-run); fi
-          node scripts/reel-reminder.mjs "${ARGS[@]}"
+          node scripts/daily-reminder.mjs "${ARGS[@]}"

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* Series 1 (Nov 2026) tool: reads archive/posts-2026-11.json. Series 2 renders with scripts/render-s2.mjs. */
 /**
  * Puts original background music (scripts/music.mjs) on the reels in media/, replacing the silent track.
  * The video stream is copied untouched; the mood comes from each reel's "sound" in posts.json.
@@ -17,7 +18,7 @@ import { makeTrack, moodFor } from "./music.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const HOLD = 3.2, FADE = 0.5; // must match reel() in render.mjs
-const { posts } = JSON.parse(await readFile(join(ROOT, "posts.json"), "utf8"));
+const { posts } = JSON.parse(await readFile(join(ROOT, "archive/posts-2026-11.json"), "utf8"));
 const only = process.argv.slice(2).map(Number).filter(Boolean);
 
 for (const post of posts.filter((p) => p.format === "reel" && (!only.length || only.includes(p.day)))) {

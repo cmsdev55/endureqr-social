@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* Series 1 (Nov 2026) tool: reads archive/posts-2026-11.json. Series 2 renders with scripts/render-s2.mjs. */
 /**
  * Renders the posts in posts.json into images and reels in media/. GitHub Pages serves that folder at
  * https://cmsdev55.github.io/endureqr-social/media/… (Instagram's API needs a public URL).
@@ -22,7 +23,7 @@ import qrcode from "qrcode-generator";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = join(ROOT, "media");
 const FONTS = process.env.FONTS_DIR || join(ROOT, "../stayqr/src/fonts");
-const { posts } = JSON.parse(await readFile(join(ROOT, "posts.json"), "utf8"));
+const { posts } = JSON.parse(await readFile(join(ROOT, "archive/posts-2026-11.json"), "utf8"));
 const only = process.argv.slice(2).map(Number).filter(Boolean);
 
 const C = { bg: "#07080B", raised: "#0D0F14", ink: "#F2F4F7", muted: "#9AA3B2", subtle: "#7A8294", lime: "#B6FF3B", limeInk: "#0A0D02", depth: "#6E7BFF", danger: "#FF6B6B" };
