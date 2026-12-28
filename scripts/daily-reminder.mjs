@@ -10,13 +10,14 @@
  *   node scripts/daily-reminder.mjs --dry-run           # what today's reminder would say
  *   node scripts/daily-reminder.mjs --day 5 --dry-run   # the reminder for day 5
  *
- * Day 1 is "start" in posts.json (community.json uses the same days).
+ * Day 1 is "start" in posts.json (community.json uses the same days). One-off posts in specials.json add their X
+ * text on their date, even before the series starts.
  * Environment: GITHUB_TOKEN + GITHUB_REPOSITORY (given by Actions), REMINDER_ASSIGNEE (optional, default: repo owner).
  */
 import { readFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { dateFor, dayFor, mediaFor } from "./captions.mjs";
+import { MEDIA, dateFor, dayFor, mediaFor } from "./captions.mjs";
 import { xLength } from "./x.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -28,23 +29,26 @@ const file = JSON.parse(await readFile(join(ROOT, "posts.json"), "utf8"));
 const community = JSON.parse(await readFile(join(ROOT, "community.json"), "utf8").catch(() => '{"days":[]}'));
 const start = file.start || process.env.SOCIAL_START_DATE;
 if (!start) throw new Error('posts.json needs a "start" date');
+const { specials = [] } = JSON.parse(await readFile(join(ROOT, "specials.json"), "utf8").catch(() => "{}"));
 const day = dayArg || dayFor(start);
 const when = dateFor(start, day);
 const post = file.posts.find((p) => p.day === day);
 const extra = community.days.find((d) => d.day === day);
-if (!post && !extra) {
+const special = specials.find((s) => s.date === when && s.x); // one-off posts (specials.json) on their date
+if (!post && !extra && !special) {
   console.log(day < 1 ? `Day ${day}: the series starts on ${start}. No reminder yet.` : `Day ${day}: nothing in posts.json or community.json. Add the next month to keep going.`);
   process.exit(0);
 }
 
 const TITLE = "📣 Today";
-const title = `${TITLE} (${when}): day ${day}: post on X, Quora and Reddit`;
+const title = post || extra ? `${TITLE} (${when}): day ${day}: post on X, Quora and Reddit` : `${TITLE} (${when}): ${special.name} for X`;
 const quote = (t) => "```\n" + t + "\n```";
 const parts = [];
 
-if (post?.x) {
-  if (xLength(post.x) > 280) throw new Error(`Day ${day} X text is ${xLength(post.x)} characters; X allows 280`);
-  const media = mediaFor(post, file.series);
+const xPost = post?.x ? { x: post.x, media: mediaFor(post, file.series) } : special ? { x: special.x, media: { images: special.images.map((f) => `${MEDIA}/${f}`) } } : null;
+if (xPost) {
+  if (xLength(xPost.x) > 280) throw new Error(`Day ${day} X text is ${xLength(xPost.x)} characters; X allows 280`);
+  const media = xPost.media;
   const n = Math.min(media.images?.length || 0, 4);
   const attach = media.video
     ? `Attach the video (open, save, then add it in X with the 🖼️ button): ${media.video}`
@@ -55,9 +59,9 @@ ${media.images.slice(0, 4).map((u, i) => `[Image ${i + 1}](${u})`).join(" · ")}
 ${media.images.slice(0, 4).map((u) => `<img src="${u}" width="150">`).join(" ")}`;
   parts.push(`## 1. X (Twitter)
 
-**[Open X with the text already filled in](https://x.com/intent/post?text=${encodeURIComponent(post.x)})** (on your phone it opens the X app). Or copy it (${xLength(post.x)}/280):
+**[Open X with the text already filled in](https://x.com/intent/post?text=${encodeURIComponent(xPost.x)})** (on your phone it opens the X app). Or copy it (${xLength(xPost.x)}/280):
 
-${quote(post.x)}
+${quote(xPost.x)}
 
 ${attach}
 

@@ -34,6 +34,7 @@ jobs:
           sparse-checkout: |
             posts.json
             community.json
+            specials.json
             scripts/daily-reminder.mjs
             scripts/captions.mjs
             scripts/x.mjs

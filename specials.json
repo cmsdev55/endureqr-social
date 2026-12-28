@@ -1,14 +1,55 @@
 {
-  "note": "One-off posts on a set date (UTC), on top of the daily posts.json post. Instagram + Facebook are posted automatically by the daily workflow (post.mjs --special); X is sent as an email reminder (x-reminder.mjs) to post by hand. Images live in media/.",
+  "note": "One-off posts on a set date (UTC), on top of the daily posts.json post. Instagram + Facebook are posted automatically by the daily workflow (post.mjs --special); the X text goes into that day's reminder (daily-reminder.mjs) to post by hand. Images live in media/.",
   "specials": [
     {
       "id": "ph-teaser",
       "name": "Product Hunt teaser",
       "date": "2026-11-22",
-      "images": ["ph-teaser.jpg"],
+      "images": [
+        "ph-teaser.jpg"
+      ],
       "ig": "On Monday I'm launching EndureQR on Product Hunt 🚀\n\nQR codes that keep working, even after you cancel. Free codes with your logo, no sign-up, no watermark, and editable dynamic codes that never get switched off on you.\n\nI'd love your feedback on the day. 🔗 endureqr.com (link in bio)\n\n#producthunt #startup #qrcode #buildinpublic #smallbusiness",
       "fb": "On Monday I'm launching EndureQR on Product Hunt 🚀\n\nQR codes that keep working, even after you cancel. Free codes with your logo, no sign-up, no watermark, and editable dynamic codes that never get switched off on you.\n\nI'd love your feedback on the day. https://endureqr.com\n\n#producthunt #startup #qrcode",
       "x": "On Monday I'm launching EndureQR on Product Hunt 🚀\n\nQR codes that keep working, even after you cancel. Free codes with your logo, no sign-up, no watermark, and editable dynamic codes that never get switched off on you.\n\nI'd love your feedback on the day. endureqr.com"
+    },
+    {
+      "id": "yearcheck",
+      "name": "Year-end QR check",
+      "date": "2026-12-29",
+      "images": [
+        "sp-yearcheck-1.jpg",
+        "sp-yearcheck-2.jpg",
+        "sp-yearcheck-3.jpg",
+        "sp-yearcheck-4.jpg"
+      ],
+      "ig": "6 QR codes to check before 2027 🗓️\n\nFive minutes now saves a box of reprints in January:\n\n✅ Menu codes: do they open this year's prices?\n✅ Wi-Fi codes: changed the password? A static Wi-Fi code needs a new print.\n✅ Holiday opening hours: is the page up to date?\n✅ Offers that end on 31 December: point them somewhere new.\n✅ Links to pages you deleted: scan them. A 404 loses the customer.\n✅ Scan stats: keep the codes people use, drop the rest.\n\nNot sure where a code goes? Our free scanner shows the full link before anything opens.\n\n🔗 endureqr.com/qr-code-scanner (link in bio)\n\n#qrcode #smallbusiness #newyear #restaurant #checklist",
+      "fb": "6 QR codes to check before 2027 🗓️\n\nFive minutes now saves a box of reprints in January:\n\n✅ Menu codes: do they open this year's prices?\n✅ Wi-Fi codes: changed the password? A static Wi-Fi code needs a new print.\n✅ Holiday opening hours: is the page up to date?\n✅ Offers that end on 31 December: point them somewhere new.\n✅ Links to pages you deleted: scan them. A 404 loses the customer.\n✅ Scan stats: keep the codes people use, drop the rest.\n\nNot sure where a code goes? Our free scanner shows the full link before anything opens.\n\n🔗 https://endureqr.com/qr-code-scanner\n\n#qrcode #smallbusiness #newyear",
+      "x": "6 QR codes to check before 2027:\n\n• Menus: this year's prices?\n• Wi-Fi: password changed? Reprint\n• Holiday hours page\n• Offers ending 31 Dec\n• Links to deleted pages\n• Scan stats: keep what's used\n\nCheck where any code goes: endureqr.com/qr-code-scanner"
+    },
+    {
+      "id": "built2026",
+      "name": "2026 in review",
+      "date": "2026-12-30",
+      "images": [
+        "sp-built2026-1.jpg",
+        "sp-built2026-2.jpg",
+        "sp-built2026-3.jpg",
+        "sp-built2026-4.jpg"
+      ],
+      "ig": "What we built in 2026 🛠️\n\nFree, no sign-up:\n• QR code generator with 19 types\n• Wi-Fi, WhatsApp and logo QR codes\n• A scanner that checks the link before it opens\n• Size calculator and printable templates\n\nWith a free account:\n• Dynamic codes you can edit after printing\n• Scan stats by day, city and device\n• A digital business card, in 3D\n• Bulk codes from a CSV (Pro)\n\nComing in 2027: the EndureQR app for iPhone and Android.\n\nThank you for every scan, comment and bug report this year.\n\n🔗 endureqr.com, link in bio\n\n#yearinreview #buildinpublic #qrcode #startup #smallbusiness",
+      "fb": "What we built in 2026 🛠️\n\nFree, no sign-up:\n• QR code generator with 19 types\n• Wi-Fi, WhatsApp and logo QR codes\n• A scanner that checks the link before it opens\n• Size calculator and printable templates\n\nWith a free account:\n• Dynamic codes you can edit after printing\n• Scan stats by day, city and device\n• A digital business card, in 3D\n• Bulk codes from a CSV (Pro)\n\nComing in 2027: the EndureQR app for iPhone and Android.\n\nThank you for every scan, comment and bug report this year.\n\n🔗 https://endureqr.com\n\n#yearinreview #buildinpublic #qrcode",
+      "x": "What we built in 2026:\n\nFree, no sign-up: QR generator (19 types), Wi-Fi, WhatsApp and logo codes, a scanner that checks links first, size calculator, printable templates.\n\nFree account: editable dynamic codes, scan stats, a 3D business card.\n\nNext: the app. endureqr.com"
+    },
+    {
+      "id": "newyear",
+      "name": "Happy new year",
+      "date": "2026-12-31",
+      "images": [
+        "sp-newyear-1.jpg"
+      ],
+      "ig": "Happy 2027! 🎉\n\nNew year, same printed codes. Ours keep working, even if you cancel a plan.\n\nStarting tomorrow: 30 days of QR tips, one a day. Real examples from cafés, shops, events and estate agents, and every free tool on the site.\n\nThank you for being here this year.\n\n— The EndureQR Team\n\n🔗 endureqr.com, link in bio\n\n#happynewyear #2027 #qrcode #smallbusiness #newyear",
+      "fb": "Happy 2027! 🎉\n\nNew year, same printed codes. Ours keep working, even if you cancel a plan.\n\nStarting tomorrow: 30 days of QR tips, one a day. Real examples from cafés, shops, events and estate agents, and every free tool on the site.\n\nThank you for being here this year.\n\n— The EndureQR Team\n\n🔗 https://endureqr.com\n\n#happynewyear #qrcode #smallbusiness",
+      "x": "Happy 2027! 🎉\n\nNew year, same printed codes. Ours keep working, even if you cancel.\n\nStarting tomorrow: 30 days of QR tips, one a day.\n\nThank you for being here this year. endureqr.com"
     }
   ]
 }
