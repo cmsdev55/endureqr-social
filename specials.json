@@ -32,12 +32,17 @@
         "answer": "As long as the service behind it keeps redirecting it. A dynamic code doesn't hold your link. It holds a short link on the provider's server, and the server forwards each scan to wherever you've set it. So the printed code never wears out, but it depends on two things you can't see from the print:\n\n1. Your plan. Many providers stop the redirect when a trial ends or a subscription lapses, and the code then opens a \"this code is inactive\" page or an upgrade offer. Read the cancellation terms before you print thousands of them. Some services keep codes redirecting after you cancel, many don't.\n2. The provider staying in business. If the company shuts down or changes its domain, every code pointing at its short links stops working.\n\nA static code has neither problem, because the destination is written into the pattern itself. The trade-off is that you can't change it later or count scans.\n\nA useful end-of-year check: scan each code you have in print and read the address preview before tapping. If it's a provider's short link, log in and confirm the account is active and the destination is still right. If it's your own web address, it keeps working as long as that page exists."
       },
       "reddit": {
-        "subreddit": "r/smallbusiness",
+        "subreddit": "r/AskMarketing",
         "type": "comment",
-        "find": "https://www.reddit.com/r/smallbusiness/search/?q=qr+code&sort=new&t=month",
+        "find": "https://www.reddit.com/r/AskMarketing/search/?q=qr+code&sort=new&t=month",
         "title": null,
         "look_for": "Someone whose QR code stopped working, or who asks why their QR code 'expired' or wants a subscription.",
-        "body": "If it suddenly opens a \"code inactive\" or \"upgrade\" page, it was almost certainly a dynamic code from a generator with a free trial. The code points at their short link, and when the trial ends they stop forwarding it. Nothing is wrong with the print.\n\nYour options:\n1. Pay them to reactivate it, if the code is on a lot of printed stuff.\n2. If it's only on a few things, make a new static code that points straight at your page and replace them. Static codes can't expire because the link is in the pattern itself.\n3. Before you print anything next time, scan the code and read the address it shows. If it's not your own domain, find out what happens to it when you stop paying.\n\nWorth checking everything you printed this year before January. Takes ten minutes."
+        "body": "Short answer: not for that code, sorry. The code in circulation doesn't contain your link, it contains the generator's short link, and only they control where it goes. Nobody else can turn it into a static code.\n\nYour options:\n1. Sign up for a month to keep it working while you replace it, if a lot of them are out there.\n2. Ask them whether they'll keep it redirecting if you cancel. Some do.\n3. Make a new static code that holds your own web address (free, never expires) and replace or sticker over the old ones.\n\nNext time, scan the code before you print and read the address your phone shows. If it's not your own domain, find out what happens when you stop paying.",
+        "thread": {
+          "url": "https://www.reddit.com/r/AskMarketing/comments/1ymf6xc/have_an_expiring_qr_code/",
+          "title": "Have an expiring QR code...",
+          "posted": "2026-12-16"
+        }
       }
     },
     {
@@ -60,12 +65,17 @@
         "answer": "It depends on whether you'll need to change the code later.\n\nFor a code that never changes (a WiFi sign, a link to your own website, a contact card), any generator that makes a static code is fine, and you shouldn't pay for it. Check three things: no sign-up, no watermark, and the code opens your own link rather than the generator's short link. Download SVG or PDF for print, PNG for screens.\n\nFor a code you might need to edit after printing, or where you want scan counts, you need a dynamic code, and that's where the choice matters. Ask each service:\n- What happens to my codes if I cancel? Many stop redirecting.\n- Can I export my scan data?\n- Is there a cap on scans?\n\nFull disclosure: I make EndureQR (endureqr.com). It makes static codes free with no sign-up or watermark, and its dynamic codes keep redirecting even after you cancel, which is the reason it exists. QR Code Monkey is also good for free static designs, and the big paid platforms make sense if you need team features.\n\nWhichever you use, scan the printed proof on an iPhone and an Android phone before you order the full run."
       },
       "reddit": {
-        "subreddit": "r/marketing",
+        "subreddit": "r/smallbusiness",
         "type": "comment",
-        "find": "https://www.reddit.com/r/marketing/search/?q=qr+code+generator&sort=new&t=month",
+        "find": "https://www.reddit.com/r/smallbusiness/search/?q=qr+code+generator&sort=new&t=month",
         "title": null,
         "look_for": "Someone asking which QR code generator to use, or complaining about a generator's subscription.",
-        "body": "Short version: if the destination will never change, use a static code from any free generator and don't pay anything. If you need to edit it after printing or track scans, you need dynamic, and the one question that matters is what happens to the code if you cancel. A lot of them stop redirecting, which is how people end up with 5,000 flyers pointing at an upgrade page.\n\nAlso scan the code and read the preview. If it opens their short link instead of yours, you're tied to that company for as long as the print is out there."
+        "body": "For a simple project you want a static code, and then the generator barely matters. A static code holds your link in the pattern itself, so there's nothing to expire or lock later.\n\nHow to check any generator in ten seconds: make the code, scan it with your phone and read the address it shows. If it's your own link, it's static and it'll work forever. If it's the generator's domain, it's a dynamic code, and that's the kind that gets limited or switched off later.\n\nOnly go dynamic if you need to change the destination after printing or count scans, and then ask one question first: what happens to my codes if I cancel? A lot of them stop redirecting.",
+        "thread": {
+          "url": "https://www.reddit.com/r/smallbusiness/comments/1tog7d6/whats_a_good_free_qr_code_generator_that_doesnt/",
+          "title": "What’s a good free QR code generator that doesn’t lock the code later?",
+          "posted": "2026-05-26"
+        }
       }
     },
     {
@@ -90,7 +100,12 @@
         "find": "https://www.reddit.com/r/restaurateur/search/?q=qr+menu&sort=new&t=year",
         "title": null,
         "look_for": "Someone asking whether QR menus are worth it, or saying customers complain about them.",
-        "body": "QR menus work for most places when they're optional: a few printed menus for anyone who asks, the code on every table for everyone else.\n\nWhat cuts the complaints:\n- The code opens the menu straight away. No app, no sign-up, no pop-ups.\n- The menu is a fast web page, not a 12 MB PDF that crawls on bad signal.\n- The code is big enough to scan from a seat (3 cm or more on a table tent), with \"Scan for menu\" under it.\n- When prices change, the menu page changes, not the code. Point it at a link you control so you never reprint.\n\nTest it on an old phone on mobile data before service. That tells you quickly whether it's annoying."
+        "body": "Good tip. While someone's checking them, a few other things that cut guest complaints about QR menus:\n- The code opens the menu straight away. No app, no sign-up, no pop-ups.\n- A fast web page, not a 12 MB PDF that crawls on bad signal.\n- Big enough to scan from a seat (3 cm or more on a table tent), with \"Scan for menu\" under it.\n- When prices change, the menu page changes, not the code. Point it at a link you control so you never reprint.\n- A few printed menus for anyone who asks.\n\nTest it on an old phone on mobile data before service. That tells you quickly whether it's annoying.",
+        "thread": {
+          "url": "https://www.reddit.com/r/restaurateur/comments/1ye80b4/quick_tip_check_your_table_menu_qr_codes_arent/",
+          "title": "Quick tip: check your table menu QR codes aren't tied to an expiring trial",
+          "posted": "2026-12-06"
+        }
       }
     }
   ]

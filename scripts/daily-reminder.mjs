@@ -96,14 +96,22 @@ ${q.link ? "\nThis one has a link to EndureQR with the \"I make EndureQR\" line.
 
 if (extra?.reddit) {
   const r = extra.reddit;
+  const linkText = (t) => t.replace(/[\[\]]/g, "");
   const what = r.type === "post"
-    ? `**Make a new post** in ${r.subreddit}. First read the subreddit's rules (sidebar) and check posts like this are allowed.
+    ? `### 👉 [Make a new post in ${r.subreddit}](${r.submit || `https://www.reddit.com/${r.subreddit}/submit`})
+
+First read the subreddit's rules (sidebar) and check posts like this are allowed.
 
 **Title:**
+
 ${quote(r.title)}
 
 **Text:**`
-    : `### 👉 [Find a thread in ${r.subreddit}](${r.find})
+    : r.thread
+      ? `### 👉 [Open the thread: ${linkText(r.thread.title)}](${r.thread.url})
+
+In ${r.subreddit}${r.thread.posted ? `, posted ${r.thread.posted}` : ""}. Read the post, then reply to it in the comment box under it with this (change anything that doesn't fit what they asked):`
+      : `### 👉 [Find a thread in ${r.subreddit}](${r.find})
 
 **Look for:** ${r.look_for}
 
@@ -113,7 +121,7 @@ ${quote(r.title)}
 ${what}
 
 ${quote(r.body)}
-
+${r.thread && r.find ? `\nIf the thread is locked or deleted, [find another one here](${r.find}).\n` : ""}
 ⚠️ Write it in your own words before posting. Many subreddits remove posts that read like AI, and a removed post hurts the account more than skipping a day.${/endureqr/i.test(r.body) ? " This one mentions EndureQR: keep the \"I make it\" part, Reddit bans hidden self-promotion." : ""}`);
 }
 
