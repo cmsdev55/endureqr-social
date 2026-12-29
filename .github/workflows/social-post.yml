@@ -84,7 +84,8 @@ jobs:
         run: |
           ARGS=(--special)
           if [ "$DRY_RUN" = "true" ]; then ARGS+=(--dry-run); fi
-          node scripts/post.mjs "${ARGS[@]}"
+          # A date can have more than one special: post each (each one checks it isn't already up)
+          for n in 1 2 3; do node scripts/post.mjs "${ARGS[@]}" --nth $n; done
       # Saved even if Instagram/Facebook failed, so a retry run doesn't post to X twice
       - if: always() && hashFiles('.x-posted') != '' && steps.xdone.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4

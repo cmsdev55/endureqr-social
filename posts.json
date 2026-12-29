@@ -904,7 +904,7 @@
      "img": "assets/shots/app-welcome.png",
      "eyebrow": "Coming soon",
      "title": "EndureQR is getting an **app.**",
-     "sub": "iPhone and Android. Here's a first look.",
+     "sub": "Google Play first, then iPhone. Here's a first look.",
      "tag": "Mobile app",
      "phoneW": 560
     },
@@ -942,8 +942,8 @@
      "total": 4
     }
    ],
-   "caption": "We're building the EndureQR app for iPhone and Android. A first look at the designs:\n\n🔍 A scanner that checks the link before it opens, and warns you about risky ones\n🎨 Make and style codes on your phone, free, no watermark\n🔁 Change a dynamic code's link and see its scans from anywhere\n\nScanning and creating will work without an account.\n\nWhat would you want the app to do? Tell us in the comments.",
-   "x": "We're building the EndureQR app for iPhone and Android 📱\n\n• Scanner that checks links before they open\n• Make and style codes, free\n• Change a link + see scans anywhere\n\nWhat should it do? Replies open 👇"
+   "caption": "The EndureQR app is on its way: Google Play first, iPhone next. A first look:\n\n🔍 A scanner that checks the link before it opens, and warns you about risky ones\n🎨 Make and style codes on your phone, free, no watermark\n🔁 Change a dynamic code's link and see its scans from anywhere\n\nScanning and creating will work without an account.\n\nWhat would you want the app to do? Tell us in the comments.",
+   "x": "The EndureQR app is on its way: Google Play first, iPhone next 📱\n\n• Scanner that checks links before they open\n• Make and style codes, free\n• Change a link + see scans anywhere\n\nWhat should it do? Replies open 👇"
   },
   {
    "day": 18,

@@ -8,6 +8,7 @@
  *   node scripts/post.mjs --day 5              # post day 5 now
  *   node scripts/post.mjs --special --dry-run  # today's one-off from specials.json (Instagram + Facebook)
  *   node scripts/post.mjs --special --id ph-teaser --dry-run
+ *   node scripts/post.mjs --special --nth 2 --dry-run  # the second special on today's date
  *
  * Environment (GitHub → Settings → Secrets and variables → Actions):
  *   META_PAGE_TOKEN    secret   long-lived Page access token (see SETUP.md)
@@ -61,9 +62,11 @@ if (SPECIAL) {
   const { specials } = JSON.parse(await readFile(join(ROOT, "specials.json"), "utf8"));
   const idArg = argv.includes("--id") ? argv[argv.indexOf("--id") + 1] : null;
   const date = new Date().toISOString().slice(0, 10);
-  post = specials.find((s) => (idArg ? s.id === idArg : s.date === date));
+  // --nth N: the Nth special on today's date (a date can have more than one; the workflow posts each in turn)
+  const nth = argv.includes("--nth") ? Number(argv[argv.indexOf("--nth") + 1]) : 1;
+  post = idArg ? specials.find((s) => s.id === idArg) : specials.filter((s) => s.date === date)[nth - 1];
   if (!post) {
-    console.log(idArg ? `No special with id "${idArg}".` : `No special post for ${date}.`);
+    console.log(idArg ? `No special with id "${idArg}".` : nth > 1 ? `No special #${nth} for ${date}.` : `No special post for ${date}.`);
     process.exit(0);
   }
   day = post.id;

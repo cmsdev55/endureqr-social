@@ -1,5 +1,5 @@
 {
-  "note": "One-off posts on a set date (UTC), on top of the daily posts.json post. Instagram + Facebook are posted automatically by the daily workflow (post.mjs --special); the X text goes into that day's reminder (daily-reminder.mjs) to post by hand, with the special's own \"quora\" and \"reddit\" drafts when it has them (for days outside the series). Images live in media/.",
+  "note": "One-off posts on a set date (UTC), on top of the daily posts.json post. Instagram + Facebook are posted automatically by the daily workflow (post.mjs --special); the X text goes into that day's reminder (daily-reminder.mjs) to post by hand, with the special's own \"quora\" and \"reddit\" drafts when it has them (for days outside the series). Images live in media/. Two specials can share a date: they post in the order listed (the last one ends up on top of the Instagram grid).",
   "specials": [
     {
       "id": "ph-teaser",
@@ -55,8 +55,8 @@
         "sp-built2026-3.jpg",
         "sp-built2026-4.jpg"
       ],
-      "ig": "What we built in 2026 🛠️\n\nFree, no sign-up:\n• QR code generator with 19 types\n• Wi-Fi, WhatsApp and logo QR codes\n• A scanner that checks the link before it opens\n• Size calculator and printable templates\n\nWith a free account:\n• Dynamic codes you can edit after printing\n• Scan stats by day, city and device\n• A digital business card, in 3D\n• Bulk codes from a CSV (Pro)\n\nComing in 2027: the EndureQR app for iPhone and Android.\n\nThank you for every scan, comment and bug report this year.\n\n🔗 endureqr.com, link in bio\n\n#yearinreview #buildinpublic #qrcode #startup #smallbusiness",
-      "fb": "What we built in 2026 🛠️\n\nFree, no sign-up:\n• QR code generator with 19 types\n• Wi-Fi, WhatsApp and logo QR codes\n• A scanner that checks the link before it opens\n• Size calculator and printable templates\n\nWith a free account:\n• Dynamic codes you can edit after printing\n• Scan stats by day, city and device\n• A digital business card, in 3D\n• Bulk codes from a CSV (Pro)\n\nComing in 2027: the EndureQR app for iPhone and Android.\n\nThank you for every scan, comment and bug report this year.\n\n🔗 https://endureqr.com\n\n#yearinreview #buildinpublic #qrcode",
+      "ig": "What we built in 2026 🛠️\n\nFree, no sign-up:\n• QR code generator with 19 types\n• Wi-Fi, WhatsApp and logo QR codes\n• A scanner that checks the link before it opens\n• Size calculator and printable templates\n\nWith a free account:\n• Dynamic codes you can edit after printing\n• Scan stats by day, city and device\n• A digital business card, in 3D\n• Bulk codes from a CSV (Pro)\n\nComing soon: the EndureQR app, on Google Play first.\n\nThank you for every scan, comment and bug report this year.\n\n🔗 endureqr.com, link in bio\n\n#yearinreview #buildinpublic #qrcode #startup #smallbusiness",
+      "fb": "What we built in 2026 🛠️\n\nFree, no sign-up:\n• QR code generator with 19 types\n• Wi-Fi, WhatsApp and logo QR codes\n• A scanner that checks the link before it opens\n• Size calculator and printable templates\n\nWith a free account:\n• Dynamic codes you can edit after printing\n• Scan stats by day, city and device\n• A digital business card, in 3D\n• Bulk codes from a CSV (Pro)\n\nComing soon: the EndureQR app, on Google Play first.\n\nThank you for every scan, comment and bug report this year.\n\n🔗 https://endureqr.com\n\n#yearinreview #buildinpublic #qrcode",
       "x": "What we built in 2026:\n\nFree, no sign-up: QR generator (19 types), Wi-Fi, WhatsApp and logo codes, a scanner that checks links first, size calculator, printable templates.\n\nFree account: editable dynamic codes, scan stats, a 3D business card.\n\nNext: the app. endureqr.com",
       "quora": {
         "question": "What are the best QR code generators available online?",
@@ -77,6 +77,20 @@
           "posted": "2026-05-26"
         }
       }
+    },
+    {
+      "id": "appsoon",
+      "name": "App coming soon to Google Play",
+      "date": "2026-12-30",
+      "images": [
+        "sp-appsoon-1.jpg",
+        "sp-appsoon-2.jpg",
+        "sp-appsoon-3.jpg",
+        "sp-appsoon-4.jpg",
+        "sp-appsoon-5.jpg"
+      ],
+      "ig": "The EndureQR app is coming soon to Google Play 📱\n\nEverything you use on endureqr.com, in your pocket:\n\n🔍 Scan any QR code and see where it really goes before it opens, with a warning for risky links\n🎨 Make 19 kinds of QR code with your colours, logo and a frame. Free, no watermark\n💾 Save as PNG, SVG or PDF, share it or print it from your phone\n🔁 Change a dynamic code's link after printing and see its scans\n\nScanning and making codes work without an account. Sign in and your codes, cards and stats from the website are all there.\n\nAndroid first, iPhone next. Follow us so you see it the day it's live.\n\n🔗 endureqr.com, link in bio\n\n#android #googleplay #comingsoon #qrcode #app",
+      "fb": "The EndureQR app is coming soon to Google Play 📱\n\nEverything you use on endureqr.com, in your pocket:\n\n🔍 Scan any QR code and see where it really goes before it opens, with a warning for risky links\n🎨 Make 19 kinds of QR code with your colours, logo and a frame. Free, no watermark\n💾 Save as PNG, SVG or PDF, share it or print it from your phone\n🔁 Change a dynamic code's link after printing and see its scans\n\nScanning and making codes work without an account. Sign in and your codes, cards and stats from the website are all there.\n\nAndroid first, iPhone next. Follow us so you see it the day it's live.\n\n🔗 https://endureqr.com\n\n#android #googleplay #comingsoon"
     },
     {
       "id": "newyear",
