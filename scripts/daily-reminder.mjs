@@ -44,7 +44,15 @@ if (!post && !extra && !special) {
 const TITLE = "📣 Today";
 const what = [(post?.x || special) && "X", extra?.quora && "Quora", extra?.reddit && "Reddit"].filter(Boolean);
 const title = `${TITLE} (${when}): ${post ? `day ${day}` : special.name}: post on ${what.length > 1 ? `${what.slice(0, -1).join(", ")} and ${what.at(-1)}` : what[0]}`;
-const quote = (t) => "```\n" + t + "\n```";
+// Text to copy goes in as plain paragraphs, not a code box: copied from the email, a code box comes out in an odd
+// monospace format. Markdown characters are escaped so "1." and "- " lines stay text instead of becoming lists.
+const quote = (t) =>
+  t
+    .replace(/[\\`*_<>\[\]#|~]/g, (c) => "\\" + c)
+    .replace(/^(\s*)(\d+)\./gm, "$1$2\\.")
+    .replace(/^(\s*)([-+])(?=\s)/gm, "$1\\$2")
+    .replace(/^/, "✂️ ━━━━━ *copy from here* ━━━━━\n\n")
+    .concat("\n\n✂️ ━━━━━ *copy up to here* ━━━━━");
 const parts = [];
 
 const xPost = post?.x ? { x: post.x, media: mediaFor(post, file.series) } : special ? { x: special.x, media: { images: special.images.map((f) => `${MEDIA}/${f}`) } } : null;
