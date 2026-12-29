@@ -19,6 +19,10 @@ on:
         description: "Dry run (show the reminder, create nothing)"
         type: boolean
         default: false
+      resend:
+        description: "Send today's reminder again (new email), even if it already went out"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -47,8 +51,10 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DAY: ${{ inputs.day }}
           DRY_RUN: ${{ inputs.dry_run }}
+          RESEND: ${{ inputs.resend }}
         run: |
           ARGS=()
           if [[ "$DAY" =~ ^[0-9]+$ ]]; then ARGS+=(--day "$DAY"); fi
           if [ "$DRY_RUN" = "true" ]; then ARGS+=(--dry-run); fi
+          if [ "$RESEND" = "true" ]; then ARGS+=(--resend); fi
           node scripts/daily-reminder.mjs "${ARGS[@]}"

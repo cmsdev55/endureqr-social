@@ -9,6 +9,7 @@
  *
  *   node scripts/daily-reminder.mjs --dry-run           # what today's reminder would say
  *   node scripts/daily-reminder.mjs --day 5 --dry-run   # the reminder for day 5
+ *   node scripts/daily-reminder.mjs --resend            # send today's again (Actions "Run workflow" with Resend ticked)
  *
  * Day 1 is "start" in posts.json (community.json uses the same days). One-off posts in specials.json add their X
  * text on their date, even before the series starts.
@@ -155,7 +156,9 @@ for (const old of mine.filter((i) => i.state === "open" && i.title !== title)) {
 // GitHub's "you were assigned" email leaves the issue text out; a comment's email has all of it (links, images).
 // So the whole reminder is also posted as a comment, and the email is the reminder.
 let issue = mine.find((i) => i.title === title);
-if (issue?.comments > 0) {
+// --resend: post today's reminder again (a new comment, so a new email). Must run in Actions: GitHub never emails
+// you about your own comments, so a comment posted with the owner's token sends no email.
+if (issue?.comments > 0 && !argv.includes("--resend")) {
   console.log(`Already sent: ${title}`);
   process.exit(0);
 }
