@@ -1,5 +1,5 @@
 {
-  "note": "One-off posts on a set date (UTC), on top of the daily posts.json post. Instagram + Facebook are posted automatically by the daily workflow (post.mjs --special); the X text goes into that day's reminder (daily-reminder.mjs) to post by hand. Images live in media/.",
+  "note": "One-off posts on a set date (UTC), on top of the daily posts.json post. Instagram + Facebook are posted automatically by the daily workflow (post.mjs --special); the X text goes into that day's reminder (daily-reminder.mjs) to post by hand, with the special's own \"quora\" and \"reddit\" drafts when it has them (for days outside the series). Images live in media/.",
   "specials": [
     {
       "id": "ph-teaser",
@@ -24,7 +24,21 @@
       ],
       "ig": "6 QR codes to check before 2027 🗓️\n\nFive minutes now saves a box of reprints in January:\n\n✅ Menu codes: do they open this year's prices?\n✅ Wi-Fi codes: changed the password? A static Wi-Fi code needs a new print.\n✅ Holiday opening hours: is the page up to date?\n✅ Offers that end on 31 December: point them somewhere new.\n✅ Links to pages you deleted: scan them. A 404 loses the customer.\n✅ Scan stats: keep the codes people use, drop the rest.\n\nNot sure where a code goes? Our free scanner shows the full link before anything opens.\n\n🔗 endureqr.com/qr-code-scanner (link in bio)\n\n#qrcode #smallbusiness #newyear #restaurant #checklist",
       "fb": "6 QR codes to check before 2027 🗓️\n\nFive minutes now saves a box of reprints in January:\n\n✅ Menu codes: do they open this year's prices?\n✅ Wi-Fi codes: changed the password? A static Wi-Fi code needs a new print.\n✅ Holiday opening hours: is the page up to date?\n✅ Offers that end on 31 December: point them somewhere new.\n✅ Links to pages you deleted: scan them. A 404 loses the customer.\n✅ Scan stats: keep the codes people use, drop the rest.\n\nNot sure where a code goes? Our free scanner shows the full link before anything opens.\n\n🔗 https://endureqr.com/qr-code-scanner\n\n#qrcode #smallbusiness #newyear",
-      "x": "6 QR codes to check before 2027:\n\n• Menus: this year's prices?\n• Wi-Fi: password changed? Reprint\n• Holiday hours page\n• Offers ending 31 Dec\n• Links to deleted pages\n• Scan stats: keep what's used\n\nCheck where any code goes: endureqr.com/qr-code-scanner"
+      "x": "6 QR codes to check before 2027:\n\n• Menus: this year's prices?\n• Wi-Fi: password changed? Reprint\n• Holiday hours page\n• Offers ending 31 Dec\n• Links to deleted pages\n• Scan stats: keep what's used\n\nCheck where any code goes: endureqr.com/qr-code-scanner",
+      "quora": {
+        "question": "How long does a dynamic QR code last?",
+        "url": "https://www.quora.com/How-long-does-a-dynamic-QR-code-last",
+        "link": false,
+        "answer": "As long as the service behind it keeps redirecting it. A dynamic code doesn't hold your link. It holds a short link on the provider's server, and the server forwards each scan to wherever you've set it. So the printed code never wears out, but it depends on two things you can't see from the print:\n\n1. Your plan. Many providers stop the redirect when a trial ends or a subscription lapses, and the code then opens a \"this code is inactive\" page or an upgrade offer. Read the cancellation terms before you print thousands of them. Some services keep codes redirecting after you cancel, many don't.\n2. The provider staying in business. If the company shuts down or changes its domain, every code pointing at its short links stops working.\n\nA static code has neither problem, because the destination is written into the pattern itself. The trade-off is that you can't change it later or count scans.\n\nA useful end-of-year check: scan each code you have in print and read the address preview before tapping. If it's a provider's short link, log in and confirm the account is active and the destination is still right. If it's your own web address, it keeps working as long as that page exists."
+      },
+      "reddit": {
+        "subreddit": "r/smallbusiness",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/smallbusiness/search/?q=qr+code&sort=new&t=month",
+        "title": null,
+        "look_for": "Someone whose QR code stopped working, or who asks why their QR code 'expired' or wants a subscription.",
+        "body": "If it suddenly opens a \"code inactive\" or \"upgrade\" page, it was almost certainly a dynamic code from a generator with a free trial. The code points at their short link, and when the trial ends they stop forwarding it. Nothing is wrong with the print.\n\nYour options:\n1. Pay them to reactivate it, if the code is on a lot of printed stuff.\n2. If it's only on a few things, make a new static code that points straight at your page and replace them. Static codes can't expire because the link is in the pattern itself.\n3. Before you print anything next time, scan the code and read the address it shows. If it's not your own domain, find out what happens to it when you stop paying.\n\nWorth checking everything you printed this year before January. Takes ten minutes."
+      }
     },
     {
       "id": "built2026",
@@ -38,7 +52,21 @@
       ],
       "ig": "What we built in 2026 🛠️\n\nFree, no sign-up:\n• QR code generator with 19 types\n• Wi-Fi, WhatsApp and logo QR codes\n• A scanner that checks the link before it opens\n• Size calculator and printable templates\n\nWith a free account:\n• Dynamic codes you can edit after printing\n• Scan stats by day, city and device\n• A digital business card, in 3D\n• Bulk codes from a CSV (Pro)\n\nComing in 2027: the EndureQR app for iPhone and Android.\n\nThank you for every scan, comment and bug report this year.\n\n🔗 endureqr.com, link in bio\n\n#yearinreview #buildinpublic #qrcode #startup #smallbusiness",
       "fb": "What we built in 2026 🛠️\n\nFree, no sign-up:\n• QR code generator with 19 types\n• Wi-Fi, WhatsApp and logo QR codes\n• A scanner that checks the link before it opens\n• Size calculator and printable templates\n\nWith a free account:\n• Dynamic codes you can edit after printing\n• Scan stats by day, city and device\n• A digital business card, in 3D\n• Bulk codes from a CSV (Pro)\n\nComing in 2027: the EndureQR app for iPhone and Android.\n\nThank you for every scan, comment and bug report this year.\n\n🔗 https://endureqr.com\n\n#yearinreview #buildinpublic #qrcode",
-      "x": "What we built in 2026:\n\nFree, no sign-up: QR generator (19 types), Wi-Fi, WhatsApp and logo codes, a scanner that checks links first, size calculator, printable templates.\n\nFree account: editable dynamic codes, scan stats, a 3D business card.\n\nNext: the app. endureqr.com"
+      "x": "What we built in 2026:\n\nFree, no sign-up: QR generator (19 types), Wi-Fi, WhatsApp and logo codes, a scanner that checks links first, size calculator, printable templates.\n\nFree account: editable dynamic codes, scan stats, a 3D business card.\n\nNext: the app. endureqr.com",
+      "quora": {
+        "question": "What are the best QR code generators available online?",
+        "url": "https://www.quora.com/What-are-the-best-QR-code-generators-available-online",
+        "link": true,
+        "answer": "It depends on whether you'll need to change the code later.\n\nFor a code that never changes (a WiFi sign, a link to your own website, a contact card), any generator that makes a static code is fine, and you shouldn't pay for it. Check three things: no sign-up, no watermark, and the code opens your own link rather than the generator's short link. Download SVG or PDF for print, PNG for screens.\n\nFor a code you might need to edit after printing, or where you want scan counts, you need a dynamic code, and that's where the choice matters. Ask each service:\n- What happens to my codes if I cancel? Many stop redirecting.\n- Can I export my scan data?\n- Is there a cap on scans?\n\nFull disclosure: I make EndureQR (endureqr.com). It makes static codes free with no sign-up or watermark, and its dynamic codes keep redirecting even after you cancel, which is the reason it exists. QR Code Monkey is also good for free static designs, and the big paid platforms make sense if you need team features.\n\nWhichever you use, scan the printed proof on an iPhone and an Android phone before you order the full run."
+      },
+      "reddit": {
+        "subreddit": "r/marketing",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/marketing/search/?q=qr+code+generator&sort=new&t=month",
+        "title": null,
+        "look_for": "Someone asking which QR code generator to use, or complaining about a generator's subscription.",
+        "body": "Short version: if the destination will never change, use a static code from any free generator and don't pay anything. If you need to edit it after printing or track scans, you need dynamic, and the one question that matters is what happens to the code if you cancel. A lot of them stop redirecting, which is how people end up with 5,000 flyers pointing at an upgrade page.\n\nAlso scan the code and read the preview. If it opens their short link instead of yours, you're tied to that company for as long as the print is out there."
+      }
     },
     {
       "id": "newyear",
@@ -49,7 +77,21 @@
       ],
       "ig": "Happy 2027! 🎉\n\nNew year, same printed codes. Ours keep working, even if you cancel a plan.\n\nStarting tomorrow: 30 days of QR tips, one a day. Real examples from cafés, shops, events and estate agents, and every free tool on the site.\n\nThank you for being here this year.\n\n— The EndureQR Team\n\n🔗 endureqr.com, link in bio\n\n#happynewyear #2027 #qrcode #smallbusiness #newyear",
       "fb": "Happy 2027! 🎉\n\nNew year, same printed codes. Ours keep working, even if you cancel a plan.\n\nStarting tomorrow: 30 days of QR tips, one a day. Real examples from cafés, shops, events and estate agents, and every free tool on the site.\n\nThank you for being here this year.\n\n— The EndureQR Team\n\n🔗 https://endureqr.com\n\n#happynewyear #qrcode #smallbusiness",
-      "x": "Happy 2027! 🎉\n\nNew year, same printed codes. Ours keep working, even if you cancel.\n\nStarting tomorrow: 30 days of QR tips, one a day.\n\nThank you for being here this year. endureqr.com"
+      "x": "Happy 2027! 🎉\n\nNew year, same printed codes. Ours keep working, even if you cancel.\n\nStarting tomorrow: 30 days of QR tips, one a day.\n\nThank you for being here this year. endureqr.com",
+      "quora": {
+        "question": "How do I know if a QR code is safe to scan?",
+        "url": "https://www.quora.com/How-do-I-know-if-a-QR-code-is-safe-to-scan",
+        "link": false,
+        "answer": "Scanning on its own is almost never the risk. Your camera just reads the text in the code and shows it to you. The risk is what you do next: opening a fake page and typing a password, card number or payment.\n\nSo the habit that protects you is simple: read the preview before you tap.\n\n1. Look at the address your camera shows. Does it match who's supposed to be behind the code? A parking company's code that opens an unrelated domain is a red flag.\n2. Watch for stickers. Scammers stick their own codes over real ones on parking meters, EV chargers and posters. If it looks like a sticker on top of something, check the edges.\n3. Don't pay or log in from a scanned link when there's another way. Type the official address or use the official app.\n4. Treat urgency as a warning. \"Your parcel is held, scan to pay a small fee\" is a classic.\n5. Be extra careful with codes that arrive by email. Scammers use them because email filters check links but can't read a picture of a QR code.\n\nIf you have a photo or screenshot of a code and want to see where it goes without opening it, use a QR reader that shows the decoded link first, then decide."
+      },
+      "reddit": {
+        "subreddit": "r/restaurateur",
+        "type": "comment",
+        "find": "https://www.reddit.com/r/restaurateur/search/?q=qr+menu&sort=new&t=year",
+        "title": null,
+        "look_for": "Someone asking whether QR menus are worth it, or saying customers complain about them.",
+        "body": "QR menus work for most places when they're optional: a few printed menus for anyone who asks, the code on every table for everyone else.\n\nWhat cuts the complaints:\n- The code opens the menu straight away. No app, no sign-up, no pop-ups.\n- The menu is a fast web page, not a 12 MB PDF that crawls on bad signal.\n- The code is big enough to scan from a seat (3 cm or more on a table tent), with \"Scan for menu\" under it.\n- When prices change, the menu page changes, not the code. Point it at a link you control so you never reprint.\n\nTest it on an old phone on mobile data before service. That tells you quickly whether it's annoying."
+      }
     }
   ]
 }

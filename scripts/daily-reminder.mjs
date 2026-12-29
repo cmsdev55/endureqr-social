@@ -30,18 +30,20 @@ const community = JSON.parse(await readFile(join(ROOT, "community.json"), "utf8"
 const start = file.start || process.env.SOCIAL_START_DATE;
 if (!start) throw new Error('posts.json needs a "start" date');
 const { specials = [] } = JSON.parse(await readFile(join(ROOT, "specials.json"), "utf8").catch(() => "{}"));
-const day = dayArg || dayFor(start);
+const day = dayArg ?? dayFor(start);
 const when = dateFor(start, day);
 const post = file.posts.find((p) => p.day === day);
-const extra = community.days.find((d) => d.day === day);
 const special = specials.find((s) => s.date === when && s.x); // one-off posts (specials.json) on their date
+// Quora + Reddit drafts: community.json for series days; a special can carry its own ("quora"/"reddit") for days outside the series
+const extra = community.days.find((d) => d.day === day) || (special?.quora || special?.reddit ? special : null);
 if (!post && !extra && !special) {
   console.log(day < 1 ? `Day ${day}: the series starts on ${start}. No reminder yet.` : `Day ${day}: nothing in posts.json or community.json. Add the next month to keep going.`);
   process.exit(0);
 }
 
 const TITLE = "📣 Today";
-const title = post || extra ? `${TITLE} (${when}): day ${day}: post on X, Quora and Reddit` : `${TITLE} (${when}): ${special.name} for X`;
+const what = [(post?.x || special) && "X", extra?.quora && "Quora", extra?.reddit && "Reddit"].filter(Boolean);
+const title = `${TITLE} (${when}): ${post ? `day ${day}` : special.name}: post on ${what.length > 1 ? `${what.slice(0, -1).join(", ")} and ${what.at(-1)}` : what[0]}`;
 const quote = (t) => "```\n" + t + "\n```";
 const parts = [];
 
@@ -51,15 +53,17 @@ if (xPost) {
   const media = xPost.media;
   const n = Math.min(media.images?.length || 0, 4);
   const attach = media.video
-    ? `Attach the video (open, save, then add it in X with the 🖼️ button): ${media.video}`
-    : `Attach ${n} image${n > 1 ? "s" : ""} (X allows 4; open, save, then add in X with the 🖼️ button):
+    ? `**Then attach the video:** [⬇️ Download the video](${media.video}) (save it, then add it in X with the 🖼️ button)${media.cover ? `\n\n<img src="${media.cover}" width="150">` : ""}`
+    : `**Then attach ${n} image${n > 1 ? "s" : ""}** (save each, then add them in X with the 🖼️ button):
 
-${media.images.slice(0, 4).map((u, i) => `[Image ${i + 1}](${u})`).join(" · ")}
+${media.images.slice(0, 4).map((u, i) => `[⬇️ Image ${i + 1}](${u})`).join(" · ")}
 
 ${media.images.slice(0, 4).map((u) => `<img src="${u}" width="150">`).join(" ")}`;
   parts.push(`## 1. X (Twitter)
 
-**[Open X with the text already filled in](https://x.com/intent/post?text=${encodeURIComponent(xPost.x)})** (on your phone it opens the X app). Or copy it (${xLength(xPost.x)}/280):
+### 👉 [Post on X: opens with the text filled in](https://x.com/intent/post?text=${encodeURIComponent(xPost.x)})
+
+(On your phone it opens the X app.) Or copy it (${xLength(xPost.x)}/280):
 
 ${quote(xPost.x)}
 
@@ -72,9 +76,11 @@ if (extra?.quora) {
   const q = extra.quora;
   parts.push(`## 2. Quora
 
-**Question:** [${q.question}](${q.url})
+### 👉 [Open the Quora question](${q.url})
 
-Open it, tap **Answer**, paste this and change anything you'd say differently:
+**${q.question}**
+
+Tap **Answer**, paste this and change anything you'd say differently:
 
 ${quote(q.answer)}
 ${q.link ? "\nThis one has a link to EndureQR with the \"I make EndureQR\" line. Keep that line: Quora removes answers that hide who wrote them." : "\nNo link in this one on purpose: helpful answers without links build the profile, so the answers with links get trusted."}`);
@@ -89,7 +95,7 @@ if (extra?.reddit) {
 ${quote(r.title)}
 
 **Text:**`
-    : `**Find a thread:** [search ${r.subreddit}](${r.find})
+    : `### 👉 [Find a thread in ${r.subreddit}](${r.find})
 
 **Look for:** ${r.look_for}
 
@@ -130,10 +136,16 @@ for (const old of mine.filter((i) => i.state === "open" && i.title !== title)) {
   await api(`/issues/${old.number}`, { method: "PATCH", body: JSON.stringify({ state: "closed", state_reason: "not_planned" }) });
   console.log(`Closed an earlier reminder #${old.number}`);
 }
-if (mine.some((i) => i.title === title)) {
+// GitHub's "you were assigned" email leaves the issue text out; a comment's email has all of it (links, images).
+// So the whole reminder is also posted as a comment, and the email is the reminder.
+let issue = mine.find((i) => i.title === title);
+if (issue?.comments > 0) {
   console.log(`Already sent: ${title}`);
   process.exit(0);
 }
-const assignee = process.env.REMINDER_ASSIGNEE || repo.split("/")[0];
-const issue = await api(`/issues`, { method: "POST", body: JSON.stringify({ title, body, assignees: [assignee] }) });
-console.log(`Reminder created: ${issue.html_url}`);
+if (!issue) {
+  const assignee = process.env.REMINDER_ASSIGNEE || repo.split("/")[0];
+  issue = await api(`/issues`, { method: "POST", body: JSON.stringify({ title, body, assignees: [assignee] }) });
+}
+await api(`/issues/${issue.number}/comments`, { method: "POST", body: JSON.stringify({ body }) });
+console.log(`Reminder sent: ${issue.html_url}`);
