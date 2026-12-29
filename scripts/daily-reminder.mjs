@@ -122,7 +122,7 @@ In ${r.subreddit}${r.thread.posted ? `, posted ${r.thread.posted}` : ""}. Read t
 ${what}
 
 ${quote(r.body)}
-${r.thread && r.find ? `\nIf the thread is locked or deleted, [find another one here](${r.find}).\n` : ""}
+${r.thread ? "\nIf the thread is locked or deleted, skip Reddit today.\n" : ""}
 ⚠️ Write it in your own words before posting. Many subreddits remove posts that read like AI, and a removed post hurts the account more than skipping a day.${/endureqr/i.test(r.body) ? " This one mentions EndureQR: keep the \"I make it\" part, Reddit bans hidden self-promotion." : ""}`);
 }
 
