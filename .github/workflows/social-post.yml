@@ -2,8 +2,9 @@ name: Daily social post
 
 # Posts one day of posts.json to Instagram + Facebook (+ X when SOCIAL_PLATFORMS includes x).
 # About 1 minute of GitHub Actions a day; X's API itself is pay-per-use (see scripts/x.mjs).
-# GitHub often starts scheduled runs hours late, so it is triggered three times (12:17, 14:17 and 16:17
-# Pakistan time). The first run that starts posts; the later ones see the post is already up and skip
+# GitHub often starts scheduled runs hours late (on 30 Dec 2026 none of the morning ones had started by 19:40
+# Pakistan time), so it is triggered six times (12:17, 14:17, 16:17, 18:17, 21:17 and 23:17 Pakistan time).
+# The first run that starts posts; the later ones see the post is already up and skip
 # (for X through a free cache marker, because checking X's timeline would cost API credits).
 # Setup: SETUP.md
 on:
@@ -11,6 +12,9 @@ on:
     - cron: "17 7 * * *"
     - cron: "17 9 * * *"
     - cron: "17 11 * * *"
+    - cron: "17 13 * * *"
+    - cron: "17 16 * * *"
+    - cron: "17 18 * * *"
   workflow_dispatch:
     inputs:
       day:
